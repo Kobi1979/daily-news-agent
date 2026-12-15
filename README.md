@@ -1,51 +1,50 @@
-# Briefing z 13.12.2026
+# Briefing z 15.12.2026
 
-## POGODA - Warszawa, 13.12.2026
+## POGODA - Warszawa, 15.12.2026
 
-- Słaby śnieg
-- Temperatura: -4°C do -1°C (odczuwalna -8°C do -5°C)
-- Opady: 0.1 mm, prawdopodobieństwo do 2%
-- Wiatr: do 18 km/h, w porywach 35 km/h
+- Lekka mżawka
+- Temperatura: -3°C do 2°C (odczuwalna -7°C do -2°C)
+- Opady: 1.2 mm, prawdopodobieństwo do 90%
+- Wiatr: do 14 km/h, w porywach 26 km/h
 - Indeks UV: 1
-- Wschód słońca: 07:36, zachód: 15:23
+- Wschód słońca: 07:38, zachód: 15:23
 
 ---
 
 ## Rynki światowe
-- Rezerwa Federalna podniosła stopy procentowe o 25 punktów bazowych, a decydenci (w tym Goolsbee i Waller) ostrzegają przed pogarszającą się inflacją w usługach i sugerują dalsze podwyżki.
-- Jeffrey Gundlach z DoubleLine ostrzegł przed klasycznymi sygnałami pogorszenia warunków kredytowych w reakcji na zaostrzenie retoryki i projekcji Fedu.
-- Gospodarka Wielkiej Brytanii zanotowała stagnację w październiku, osiągając gorszy wynik od rynkowych oczekiwań, mimo ogólnie solidnego trendu.
-- Właściciel marki Lego (Kirkbi) przygotowuje się do przejęcia pozostałych 52,5% udziałów w brytyjskim gigancie parków rozrywki Merlin Entertainments.
-- Amerykańskie modele sztucznej inteligencji powiększają przewagę wydajnościową nad chińskimi rywalami, mimo że Chiny przeznaczyły na politykę przemysłową ponad 5 bln USD w latach 2019–2024.
-- Spółka Micron może wyprzedzić Nvidię pod względem dynamiki zysków w indeksie S&P 500, mierząc się w tym tygodniu z publikacją raportu finansowego pośród niedoborów pamięci.
+- Rezerwa Federalna podniosła stopy procentowe o 0,25 punktu procentowego, a przedstawiciele Fed (m.in. Musalem, Waller, Goolsbee) sygnalizują potrzebę dalszych podwyżek w obliczu uporczywej inflacji.
+- Jeffrey Gundlach z DoubleLine oraz analitycy Janus Henderson ostrzegają przed pogorszeniem sytuacji kredytowej i narastającym dylematem Fedu na tle obaw o spowolnienie gospodarcze.
+- Trwa presja na Wall Street – wyprzedaż na amerykańskim rynku akcji zepchnęła indeksy S&P 500 i Nasdaq poniżej kluczowych poziomów technicznych, a analitycy nie widzą jeszcze sygnałów odbicia.
+- Akcje Oracle zanotowały wyraźny wzrost dzięki wynikom finansowym przewyższającym oczekiwania oraz nowym umowom chmurowym z Google i Metą w obszarze AI.
+- Nvidia mierzy się z ryzykami: analitycy wskazują na problemy finansowe jej partnerów z sektora „neocloud”, a czterech amerykańskich senatorów żąda natychmiastowego zakazu sprzedaży jej chipów AI do Chin i Azji Południowo-Wschodniej.
+- Koncern BP zawarł umowę o wartości 3,6 mld USD dotyczącą wyjścia z projektów na Morzu Północnym, kończąc swoją 60-letnią obecność wydobywczą w tym regionie.
 
 ## Świat
-- Liczba ofiar śmiertelnych serii eksplozji w serbskiej fabryce materiałów wybuchowych Prva Iskra w Bariczu wzrosła do 14, rannych zostało ponad 1700 osób, a śledczy nie wykluczają sabotażu.
-- Amerykańscy Republikanie wygrali dogrywki w Luizjanie, zdobywając dwa ostatnie mandaty i domykając ostateczny podział sił w Izbie Reprezentantów.
-- Indie i Kanada zawarły przełomowe porozumienie handlowe, które ma zredukować lub znieść większość ceł dwustronnych i podwoić obroty handlowe do 2030 roku.
-- Somalia po 35 latach przerwy wznawia działalność państwowych linii lotniczych, licząc na ożywienie gospodarki i więzi z diasporą.
-- W wieku 87 lat zmarł Lee Majors, amerykański aktor znany z kultowych seriali telewizyjnych, w tym „The Six Million Dollar Man”.
-- Liderka francuskich Zielonych Marine Tondelier wycofała się ze startu w wyborach prezydenckich, oficjalnie popierając Jean-Luca Mélenchona w walce z prawicą.
+- Silne trzęsienie ziemi w chińskiej prowincji Gansu zabiło co najmniej 61 osób; akcja ratunkowa prowadzona jest w warunkach silnego mrozu.
+- Nowy gabinet Izraela zatwierdził wszczęcie oficjalnego śledztwa w sprawie zaniedbań władz, które umożliwiły atak Hamasu z 7 października 2023 r.
+- Na szczycie G20 Stany Zjednoczone i Indie ogłosiły porozumienie handlowe, na mocy którego Indie zakupią amerykańskie towary o wartości 500 mld USD w ciągu pięciu lat.
+- Ponad 50 górników zostało uwięzionych pod ziemią po eksplozji w kopalni węgla w indyjskim stanie Bengal Zachodni.
+- Władimir Putin w zdalnym wystąpieniu na szczycie G20 zaprzeczał inwazji na Ukrainę, podczas gdy Rosja ogłosiła krótkie zawieszenia broni na okres świąteczny i noworoczny.
+- Służby na Cyprze rozbiły siatkę stojącą za oszustwem kryptowalutowym na kwotę 48 mln euro, w którym poszkodowanych zostało 2600 osób w Europie.
 
 ## Polska - ogólne
-- Przypadła 45. rocznica wprowadzenia stanu wojennego; przedstawiciele władz oddali hołd ofiarom i złożyli wieńce przed dawnym więzieniem przy ul. Rakowieckiej w Warszawie.
-- Szef MSZ Radosław Sikorski ostro skrytykował współprzewodniczącą niemieckiej AfD Alice Weidel za relatywizowanie historii po jej słowach o alianckich bombardowaniach z czasów II wojny światowej.
-- Po zniszczeniu zakładów w Serbii bydgoski Nitro-Chem stał się kluczowym i największym producentem trotylu w Europie poza Rosją, realizującym zamówienia dla NATO.
-- Słowaccy ratownicy odnaleźli w rejonie Rysów ciało 36-letniego polskiego turysty, który zaginął podczas wędrówki w trudnych warunkach górskich.
-- Trudne warunki zimowe i intensywne opady śniegu spowodowały liczne utrudnienia w kraju; samolot Enter Air lecący do Zielonej Góry musiał lądować w Katowicach.
-- Rzecznik MSZ potwierdził, że w wypadku polskiego autobusu na północy Niemiec zginął jeden obywatel Polski, a kolejny jest w stanie ciężkim.
+- Komisja Europejska zatwierdziła wypłatę 12,7 mld euro dla Polski w ramach ostatniej transzy środków z Krajowego Planu Odbudowy (KPO).
+- Prezydent Karol Nawrocki na szczycie G20 w Miami odbył krótką rozmowę z Donaldem Trumpem oraz mówił o polskim wzroście gospodarczym, co pozytywnie skomentował premier Donald Tusk.
+- IMGW wydało ostrzeżenia meteorologiczne przed silnym mrozem oraz marznącymi opadami na obszarze kraju.
+- Sąd Okręgowy w Warszawie nakazał wszczęcie śledztwa z zawiadomienia Zbigniewa Ziobry w sprawie zmian personalnych w Prokuraturze Krajowej.
+- Ministerstwo Zdrowia ogłosiło nową listę refundacyjną od 1 stycznia 2027 r., wprowadzającą 23 nowe terapie, w tym 7 onkologicznych.
+- Ministerstwo Energii wyznaczyło maksymalne wtorkowe ceny paliw na poziomie 5,90 zł/l dla Pb95, 6,49 zł/l dla Pb98 oraz 6,88 zł/l dla diesla.
 
 ## Polska - biznes i rynki
-- GPW Benchmark ogłosiła nadzwyczajną korektę: po sesji 15 grudnia akcje Benefit Systems zastąpią spółkę Żabka w indeksie WIG20.
-- Sejm uchwalił ustawę budżetową na 2027 rok, zakładającą dochody na poziomie 696,4 mld zł, wydatki rzędu 977,6 mld zł i deficyt nie większy niż 281,2 mld zł.
-- Zarząd KGHM wyraził zgodę na zawarcie umowy kredytu obrotowego z BGK na kwotę do 450 mln USD.
-- KAS wraz z CBZC rozbiły grupę przestępczą (14 zatrzymanych), która wyłudziła z Narodowego Funduszu Zdrowia ponad 500 mln zł z refundacji leków.
-- Z raportu ManpowerGroup wynika, że w I kwartale 2027 r. 31% firm planuje rekrutacje (głównie w finansach, turystyce i logistyce), a 17% redukcję etatów.
-- Rada Polityki Pieniężnej pozostawiła stopy procentowe bez zmian, a kurs euro notował spadki wobec złotego mimo silnej pozycji dolara na świecie.
-- Rada m.st. Warszawy wydała zgodę na realizację projektu deweloperskiego Doki w Porcie Praskim.
+- Sejm uchwalił ustawę budżetową na 2027 rok, zakładającą dochody państwa na poziomie 696,4 mld zł, wydatki 977,6 mld zł oraz deficyt do 281,2 mld zł.
+- Rada Polityki Pieniężnej utrzymała stopy procentowe bez zmian do końca 2026 roku, podczas gdy złoty zyskuje wobec euro mimo mocnego dolara.
+- Konsorcjum z udziałem Budimeksu zawarło umowę koncesyjną z czeskim rządem na budowę i utrzymanie odcinka autostrady D35 o wartości ok. 71,3 mld CZK.
+- Tauron podpisał dwuletnią umowę z PPL na dostawę ponad 120 GWh energii dla trzech lotnisk: Chopina, Warszawa-Radom i Zielona Góra-Babimost.
+- Wskaźnik PMI dla polskiego przemysłu wzrósł powyżej progu 50 punktów po raz pierwszy od 20 miesięcy, sygnalizując poprawę koniunktury.
+- EBOR udzielił 50,5 mln euro gwarancji w transakcji sekurytyzacji z Erste Leasing, co pozwoli uruchomić ok. 400 mln euro nowego finansowania dla firm.
 
 ## Co obserwować dziś
-Warto obserwować rynkowe reakcje na decyzję Fed o podwyżce stóp procentowych oraz komunikaty służb w sprawie trudnych zimowych warunków pogodowych w Polsce.
+Uwagę warto zwrócić na posiedzenie rządu procedujące m.in. przepisy imigracyjne oraz reakcje rynków na ostrzeżenia meteorologiczne IMGW i jastrzębie sygnały z Fedu.
 
 ---
 
@@ -55,41 +54,44 @@ Warto obserwować rynkowe reakcje na decyzję Fed o podwyżce stóp procentowych
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| niedziela 13.12 (dziś) | 🔴 30 | 🔴 0 | 🟢 92 | **Limone sul Garda** |
-| 19.12-20.12 (za 6 dni) | 🟡 70 | 🔴 38 | 🔴 17 | **Warszawa** |
+| 19.12-20.12 (za 4 dni) | 🟡 67 | 🟠 40 | 🔴 17 | **Warszawa** |
+| 26.12-27.12 (za 11 dni) | 🟡 60 | 🔴 39 | 🟢 80 | **Limone sul Garda** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-W najbliższą niedzielę 13.12 bezkonkurencyjne jest Limone sul Garda z oceną 92/100, temperaturą 4...10°C i suchymi trasami, podczas gdy Szczyrk (ocena 0/100) jest całkowicie odradzany przez silny śnieg, mróz do -9°C i wiatr do 55 km/h. W Warszawie warunki są dziś słabe (30/100), szlaki pozostają zamarznięte i śliskie, a ujemna temperatura (-6...-1°C) drastycznie skróci zasięg baterii. W kolejny weekend (19.12–20.12) sytuacja diametralnie się odwraca: najlepszym wyborem staje się Warszawa z oceną 70/100 i suchymi trasami (2...8°C), podczas gdy w Limone sul Garda pogoda załamie się pod wpływem ulew do 23 mm i błota (ocena 17/100). Głównym zagrożeniem w Szczyrku za tydzień będzie potężny wiatr w porywach do 79 km/h oraz brak suchego okna. Należy pamiętać, że prognozy na kolejny weekend mają charakter orientacyjny, a niedzielna predykcja dla Szczyrku cechuje się niską pewnością.
+W najbliższy weekend (19.12–20.12) najlepsze warunki oferuje Warszawa ze stabilną oceną 67/100, suchymi trasami i oknem 08:00–15:00, aczkolwiek w sobotę temperatury 2...7°C oznaczają chłód i krótszy zasięg baterii. W tym samym czasie w Szczyrku (ocena 40/100) brakuje suchego okna z powodu porywów wiatru do 77–78 km/h, a w Limone sul Garda panują fatalne warunki (17/100) przez obfite opady do 29,1 mm i błoto na szlakach (przy niskiej pewności w niedzielę). Z kolei w kolejny weekend (26.12–27.12) sytuacja się odwraca i to Limone sul Garda wysuwa się na prowadzenie ze średnią 80/100 (w sobotę 84/100), jednak należy pamiętać, że ta prognoza ma charakter orientacyjny z uwagi na niską pewność. Pod koniec grudnia w Szczyrku wystąpią mróz do -6°C, opady śniegu oraz oblodzone, śliskie szlaki (oceny 33–45/100), a w Warszawie chłód i ujemne temperatury (-1...1°C) również zwiększą ryzyko oblodzenia i drenażu akumulatora. Ze względu na krótkie okno pogodowe zamykające się o 15:00–16:00, wyjazdy w obu polskich lokalizacjach wymagają ścisłego pilnowania czasu i wczesnego powrotu.
 
 ## Szczegóły weekendów
 
-### Weekend niedziela 13.12 (dziś)
+### Weekend 19.12-20.12 (za 4 dni)
 
 - **Warszawa**
-  - **Niedziela 13.12** - 🔴 **30/100** (słabo) · Pochmurno 🧊 🔋chłód · -6...-1°C · opad 0.0 mm (3%) · porywy 37 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:23 · pewność: średnia
+  - **Sobota 19.12** - 🟡 **67/100** (dobrze) · Pochmurno 🔋chłód · 2...7°C · opad 0.2 mm (6%) · porywy 36 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
+  - **Niedziela 20.12** - 🟡 **67/100** (dobrze) · Lekka mżawka · 4...7°C · opad 0.3 mm (8%) · porywy 34 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
 
 - **Szczyrk**
-  - **Niedziela 13.12** - 🔴 **0/100** (słabo) · Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -9...-0°C · opad 10.8 mm (100%) · porywy 55 km/h · szlaki: śnieg · okno bez deszczu: 08:00-13:00 · zachód 15:43 · pewność: średnia
+  - **Sobota 19.12** - 🟠 **40/100** (średnio) · Lekka mżawka 💨 · 4...7°C · opad 0.1 mm (6%) · porywy 77 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:44 · pewność: średnia
+  - **Niedziela 20.12** - 🟠 **40/100** (średnio) · Lekka mżawka 💨 · 5...8°C · opad 0.0 mm (18%) · porywy 78 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: średnia
 
 - **Limone sul Garda**
-  - **Niedziela 13.12** - 🟢 **92/100** (świetnie) · Pochmurno · 4...10°C · opad 0.0 mm (0%) · porywy 21 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:32 · pewność: średnia
+  - **Sobota 19.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 8...11°C · opad 12.8 mm (94%) · porywy 23 km/h · szlaki: błotniste · okno bez deszczu: 12:00-16:00 · zachód 16:34 · pewność: średnia
+  - **Niedziela 20.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 8...10°C · opad 29.1 mm (96%) · porywy 23 km/h · szlaki: błotniste · okno bez deszczu: brak suchego okna · zachód 16:34 · pewność: niska
 
-### Weekend 19.12-20.12 (za 6 dni)
+### Weekend 26.12-27.12 (za 11 dni)
 
 - **Warszawa**
-  - **Sobota 19.12** - 🟡 **72/100** (dobrze) · Lekka mżawka 🔋chłód · 2...6°C · opad 0.1 mm (9%) · porywy 37 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
-  - **Niedziela 20.12** - 🟡 **67/100** (dobrze) · Lekka mżawka · 3...8°C · opad 0.9 mm (18%) · porywy 37 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
+  - **Sobota 26.12** - 🟡 **65/100** (dobrze) (orientacyjnie) · Pochmurno 🔋chłód · 0...3°C · opad 0.0 mm (19%) · porywy 26 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
+  - **Niedziela 27.12** - 🟠 **55/100** (średnio) (orientacyjnie) · Pochmurno 🧊 🔋chłód · -1...1°C · opad 0.0 mm (18%) · porywy 26 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: niska
 
 - **Szczyrk**
-  - **Sobota 19.12** - 🟠 **40/100** (średnio) · Pochmurno 💨 · 5...7°C · opad 0.0 mm (10%) · porywy 79 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:44 · pewność: średnia
-  - **Niedziela 20.12** - 🔴 **35/100** (słabo) · Lekka mżawka 💨 · 3...7°C · opad 0.6 mm (28%) · porywy 75 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: niska
+  - **Sobota 26.12** - 🔴 **33/100** (słabo) (orientacyjnie) · Słaby śnieg 🧊 🔋chłód · -5...-2°C · opad 0.8 mm (34%) · porywy 29 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: niska
+  - **Niedziela 27.12** - 🟠 **45/100** (średnio) (orientacyjnie) · Lekka mżawka 🧊 🔋chłód · -6...-1°C · opad 0.0 mm (21%) · porywy 23 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 19.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 9...11°C · opad 13.0 mm (87%) · porywy 26 km/h · szlaki: błotniste · okno bez deszczu: 14:00-16:00 · zachód 16:34 · pewność: średnia
-  - **Niedziela 20.12** - 🔴 **17/100** (słabo) · Przelotne opady · 7...11°C · opad 23.0 mm (84%) · porywy 27 km/h · szlaki: błotniste · okno bez deszczu: 14:00-16:00 · zachód 16:34 · pewność: średnia
+  - **Sobota 26.12** - 🟢 **84/100** (świetnie) (orientacyjnie) · Słabe przelotne opady · 4...8°C · opad 0.0 mm (14%) · porywy 38 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: niska
+  - **Niedziela 27.12** - 🟡 **77/100** (dobrze) (orientacyjnie) · Lekka mżawka · 4...8°C · opad 2.1 mm (25%) · porywy 24 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: niska
 
 ## Najbliższe 7 dni
 
@@ -98,46 +100,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| niedz 13.12 | Pochmurno 🧊 🔋chłód | -6...-1°C | 0.0 mm (3%) | 37 km/h | zamarznięte/śliskie | 🔴 30 | średnia |
-| pon 14.12 | Słaby śnieg 🧊 🔋chłód | -6...-1°C | 0.1 mm (10%) | 32 km/h | zamarznięte/śliskie | 🔴 30 | wysoka |
-| wt 15.12 | Słaby śnieg 🧊 🔋chłód | -4...2°C | 1.5 mm (50%) | 32 km/h | lekko wilgotne | 🔴 32 | średnia |
-| śr 16.12 | Mżawka 🔋chłód | 2...4°C | 1.2 mm (56%) | 35 km/h | lekko wilgotne | 🟠 42 | średnia |
-| czw 17.12 | Mżawka 🔋chłód | 0...3°C | 0.1 mm (5%) | 21 km/h | lekko wilgotne | 🟡 65 | średnia |
-| pt 18.12 | Pochmurno 🔋chłód | 1...4°C | 0.0 mm (5%) | 32 km/h | lekko wilgotne | 🟠 57 | wysoka |
-| sob 19.12 | Lekka mżawka 🔋chłód | 2...6°C | 0.1 mm (9%) | 37 km/h | suche | 🟡 72 | średnia |
+| wt 15.12 | Lekka mżawka 🧊 🔋chłód | -5...2°C | 0.8 mm (82%) | 28 km/h | lekko wilgotne | 🟠 50 | średnia |
+| śr 16.12 | Lekka mżawka 🔋chłód | 2...4°C | 1.8 mm (77%) | 30 km/h | lekko wilgotne | 🟠 42 | niska |
+| czw 17.12 | Pochmurno 🧊 🔋chłód | -0...4°C | 0.0 mm (0%) | 24 km/h | lekko wilgotne | 🟠 55 | wysoka |
+| pt 18.12 | Pochmurno 🧊 🔋chłód | -1...3°C | 0.0 mm (4%) | 32 km/h | lekko wilgotne | 🟠 47 | średnia |
+| sob 19.12 | Pochmurno 🔋chłód | 2...7°C | 0.2 mm (6%) | 36 km/h | suche | 🟡 67 | średnia |
+| niedz 20.12 | Lekka mżawka | 4...7°C | 0.3 mm (8%) | 34 km/h | suche | 🟡 67 | średnia |
+| pon 21.12 | Lekka mżawka 🔋chłód 💨 | 5...7°C | 1.6 mm (30%) | 46 km/h | lekko wilgotne | 🟠 45 | niska |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| niedz 13.12 | Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -9...-0°C | 10.8 mm (100%) | 55 km/h | śnieg | 🔴 0 | średnia |
-| pon 14.12 | Silny śnieg ❄️ 🧊 🔋chłód 💨 | -9...0°C | 10.9 mm (100%) | 50 km/h | śnieg | 🔴 0 | średnia |
-| wt 15.12 | Lekka mżawka 🧊 🔋chłód | -9...1°C | 0.2 mm (36%) | 34 km/h | błotniste | 🔴 27 | średnia |
-| śr 16.12 | Lekka mżawka 🔋chłód 💨 | 0...4°C | 0.4 mm (32%) | 56 km/h | błotniste | 🔴 25 | niska |
-| czw 17.12 | Lekka mżawka 🧊 🔋chłód | -1...2°C | 0.1 mm (2%) | 43 km/h | lekko wilgotne | 🟠 47 | średnia |
-| pt 18.12 | Pochmurno 🔋chłód 💨 | 1...6°C | 0.0 mm (5%) | 81 km/h | suche | 🟠 40 | średnia |
-| sob 19.12 | Pochmurno 💨 | 5...7°C | 0.0 mm (10%) | 79 km/h | suche | 🟠 40 | średnia |
+| wt 15.12 | Słaby śnieg 🧊 🔋chłód | -9...1°C | 0.1 mm (30%) | 32 km/h | błotniste | 🔴 32 | średnia |
+| śr 16.12 | Lekka mżawka 🔋chłód 💨 | 0...4°C | 0.5 mm (34%) | 55 km/h | mokre, błoto miejscami | 🔴 33 | niska |
+| czw 17.12 | Pochmurno 🧊 🔋chłód 💨 | -2...4°C | 0.0 mm (0%) | 55 km/h | lekko wilgotne | 🔴 35 | średnia |
+| pt 18.12 | Pochmurno 🧊 🔋chłód 💨 | -2...6°C | 0.0 mm (0%) | 82 km/h | suche | 🔴 30 | średnia |
+| sob 19.12 | Lekka mżawka 💨 | 4...7°C | 0.1 mm (6%) | 77 km/h | suche | 🟠 40 | średnia |
+| niedz 20.12 | Lekka mżawka 💨 | 5...8°C | 0.0 mm (18%) | 78 km/h | suche | 🟠 40 | średnia |
+| pon 21.12 | Lekka mżawka 🧊 🔋chłód | -0...6°C | 1.8 mm (34%) | 44 km/h | suche | 🟠 47 | niska |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| niedz 13.12 | Pochmurno | 4...10°C | 0.0 mm (0%) | 21 km/h | suche | 🟢 92 | średnia |
-| pon 14.12 | Pochmurno | 5...10°C | 0.0 mm (0%) | 21 km/h | suche | 🟢 92 | średnia |
-| wt 15.12 | Pochmurno | 6...11°C | 0.0 mm (0%) | 18 km/h | suche | 🟢 92 | średnia |
-| śr 16.12 | Pochmurno | 7...12°C | 0.0 mm (1%) | 20 km/h | suche | 🟢 92 | wysoka |
-| czw 17.12 | Słabe przelotne opady | 8...10°C | 1.5 mm (61%) | 14 km/h | suche | 🟡 77 | niska |
-| pt 18.12 | Przelotne opady | 8...10°C | 28.4 mm (92%) | 22 km/h | błotniste | 🔴 17 | średnia |
-| sob 19.12 | Słabe przelotne opady | 9...11°C | 13.0 mm (87%) | 26 km/h | błotniste | 🔴 17 | średnia |
+| wt 15.12 | Pochmurno | 6...12°C | 0.0 mm (0%) | 20 km/h | suche | 🟢 92 | średnia |
+| śr 16.12 | Pochmurno | 7...11°C | 0.0 mm (0%) | 20 km/h | suche | 🟢 92 | średnia |
+| czw 17.12 | Mżawka | 7...10°C | 0.0 mm (62%) | 20 km/h | suche | 🟢 92 | niska |
+| pt 18.12 | Słabe przelotne opady | 7...9°C | 32.7 mm (100%) | 24 km/h | błotniste | 🔴 17 | średnia |
+| sob 19.12 | Słabe przelotne opady | 8...11°C | 12.8 mm (94%) | 23 km/h | błotniste | 🔴 17 | średnia |
+| niedz 20.12 | Słabe przelotne opady | 8...10°C | 29.1 mm (96%) | 23 km/h | błotniste | 🔴 17 | niska |
+| pon 21.12 | Mżawka | 6...11°C | 3.5 mm (77%) | 24 km/h | błotniste | 🟠 42 | niska |
 
 ## Nowości ze świata e-MTB
 
-- SCOTT zaprezentował nowy model Voltage LE 2027, odchodząc od koncepcji lekkiego e-bike'a na rzecz pełnej mocy z silnikiem Avinox M2S, baterią 800 Wh i łatwiej dostępnym damperem.
-- Amerykańska marka Revel pokazała model ReRun V2 2027, przekształcając lekkiego e-MTB w bezkompromisową maszynę enduro napędzaną silnikiem Avinox z podwojoną pojemnością akumulatora w cenie od 10 699 euro.
-- Orbea Rise LT w odsłonie na 2027 rok otrzymała nowy silnik Shimano EP810 RS generujący do 100 Nm momentu obrotowego i 600 W mocy szczytowej oraz zoptymalizowane zawieszenie.
-- W testach i poradnikach zwrócono uwagę na wpływ mapowania silników (na przykładzie MAHLE M40) na charakterystykę jazdy oraz opublikowano wskazówki dotyczące jazdy zimą bez konieczności odstawiania e-MTB na przerwę posezonową.
+- SCOTT zaprezentował model Voltage LE 2027, przekształcając lekkiego e-bike'a w maszynę full-power z silnikiem Avinox M2S, baterią 800 Wh i łatwiej dostępnym damperem.
+- Amerykańska marka Revel wprowadziła enduro e-MTB ReRun V2 2027 z jednostką Avinox, nowym zawieszeniem oraz dwukrotnie większą baterią, wyceniony od 8 999 do 13 299 euro.
+- Orbea zaktualizowała model Rise LT na sezon 2027, montując nowy silnik Shimano EP810 RS o momencie 100 Nm i mocy szczytowej 600 W wraz z własnymi akumulatorami.
+- Bosch w ramach systemu Smart integruje pracę silnika, elektronicznej zmiany biegów eShift i układu ABS, optymalizując wsparcie i bezpieczeństwo na technicznych szlakach.
 
 ## Jak liczymy prognozę
 
