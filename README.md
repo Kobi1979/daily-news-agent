@@ -1,46 +1,49 @@
-# Briefing z 16.12.2026
+# Briefing z 17.12.2026
 
-## POGODA - Warszawa, 16.12.2026
+## POGODA - Warszawa, 17.12.2026
 
-- Lekka mżawka
-- Temperatura: 3°C do 6°C (odczuwalna -1°C do 3°C)
-- Opady: 0.6 mm, prawdopodobieństwo do 70%
-- Wiatr: do 18 km/h, w porywach 35 km/h
-- Indeks UV: 0
-- Wschód słońca: 07:39, zachód: 15:23
+- Pochmurno
+- Temperatura: 2°C do 5°C (odczuwalna -1°C do 2°C)
+- Opady: 0.0 mm, prawdopodobieństwo do 0%
+- Wiatr: do 14 km/h, w porywach 27 km/h
+- Indeks UV: 1
+- Wschód słońca: 07:40, zachód: 15:23
 
 ---
 
 ## Rynki światowe
-- Inflacja w Wielkiej Brytanii pozostała na stabilnym poziomie, ponieważ tańsze paliwo zrekompensowało wyższe koszty żywności i odzieży.
-- S&P 500 ma 70% szans na zakończenie roku na plusie, choć prognozy te spadły z ponad 90% wcześniej w tym miesiącu.
-- Szef New York Fed, Williams, wskazuje na potrzebę dalszych podwyżek stóp procentowych, powołując się na wpływ sztucznej inteligencji.
-- Gospodarka Chin wykazuje dalszą słabość w listopadzie, a kluczowe wskaźniki gospodarcze i inwestycje wypadają gorzej od oczekiwań.
-- Banki centralne na świecie przygotowują się na rzadką falę zsynchronizowanych podwyżek stóp procentowych, których spodziewają się rynki.
+- TikTok został ukarany grzywną w wysokości 1,9 mld euro i nakazem wstrzymania „uzależniających funkcji”, z czym platforma się nie zgadza i zapowiada apelację.
+- USA i Indie podpisały kluczowe porozumienie handlowe („mother of all deals”), otwierając rynki w obliczu polityki celnej Donalda Trumpa.
+- Bank Anglii utrzymał stopy procentowe na poziomie 4% wbrew przewidywaniom analityków, choć nie wyklucza podwyżki w lutym.
+- Platforma handlowa Thinkorswim należąca do Charlesa Schwaba zmagała się z awarią techniczną, co utrudniło traderom zarządzanie pozycjami.
+- Indeks S&P 500 notuje spadek szans na zakończenie roku na plusie do siedmiu na dziesięć, a rynki wyceniają ryzyko recesji silniej niż ekonomiści z Wall Street.
+- Akcje spółki Moderna gwałtownie wzrosły po obiecujących wynikach badań szczepionki na raka pęcherza moczowego opracowanej z Merck.
 
 ## Świat
-- Prezydent USA Donald Trump zamknął szczyt G20, stwierdzając, że Władimir Putin chce porozumienia, ale Wołodymyr Zełenski nie.
-- Amerykańscy wysłannicy Kushner i Witkoff wzięli udział w największej od początku wojny wymianie ponad 2000 jeńców wojennych między Ukrainą a Rosją na Białorusi.
-- Izraelski ostrzał pozycji ONZ w Syrii doprowadził do śmierci i rannych wśród sił pokojowych, co potwierdził ONZ.
-- Prezydent Rwandy Kagame ostro skrytykował unijne sankcje na nowego ministra górnictwa, uznając je za akt pogardy.
-- Cztery stany w USA złożyły pozew przeciwko czołowym firmom AI, domagając się moratorium na rozwój sztucznej inteligencji bez odpowiednich zabezpieczeń.
+- Donald Trump zawetował ustawę dotyczącą akta Epsteina tuż przed upływem terminu, co wywołało polityczne starcia w Kongresie.
+- Sara Duterte została odsunięta ze stanowiska wiceprezydenta Filipin i zbanowana w polityce po skazaniu przez sąd impeachmentowy za niewyjaśniony majątek.
+- Prezydent Ukrainy Wołodymyr Zełenski określił wypowiedź Trumpa o tym, że Ukraina nie chce pokoju, jako „nonsens” stający po stronie Rosji.
+- Nigeria zmaga się z ogólnokrajową przerwą w dostawie prądu po awarii sieci energetycznej.
+- Hiszpańska policja przeszukała biura partii Vox w ramach unijnego śledztwa dotyczącego domniemanych oszustw i fałszerstw.
 
 ## Polska - ogólne
-- Kancelaria Prezydenta RP stanowczo zaprzeczyła doniesieniom Onetu o rzekomym mechanizmie załatwiania ułaskawień w zamian za wpłaty na fundację Marty Nawrockiej.
-- Służby w Oświęcimiu zatrzymały 38-letniego mężczyznę w stroju taktycznym z pałką teleskopową, który po bieganiu po ulicach zabarykadował się w mieszkaniu.
-- Łódzki sąd poszukuje na wezwanie zaginionego pana Józefa Sokołowskiego, który formalnie ma... 161 lat.
-- Michał Połuboczek został usunięty z klubu poselskiego Konfederacji i dołączył do klubu Rozwój Plus po rozmowach z Mateuszem Morawieckim.
-- Rada Europejskiej Agencji Kosmicznej jednogłośnie zatwierdziła utworzenie nowego ośrodka ESA w Polsce, co ma umocnić pozycję kraju w sektorze kosmicznym.
+- Koncern Orlen padł ofiarą poważnego cyberataku, którego ślady prowadzą do Rosji; zabezpieczono pracę rafinerii i zakładów energetycznych.
+- Jerzy Owsiak ogłosił rezygnację z kierowania Wielką Orkiestrą Świątecznej Pomocy w wyniku fali hejtu.
+- Ministerstwo Energii ustaliło maksymalne ceny paliw na piątek: benzyna 95 do 5,87 zł/l, benzyna 98 do 6,50 zł/l, a diesel do 6,82 zł/l.
+- Z Wielkiej Brytanii do Polski deportowano 37-letniego obywatela Iraku, podejrzanego o kierowanie gangiem przemytników migrantów szlakiem przez Białoruś.
+- Ambasador Ukrainy w Polsce Wasyl Bodnar kończy misję dyplomatyczną w Warszawie i wraca do Kijowa.
+- Michał Probierz został mianowany nowym selekcjonerem piłkarskiej reprezentacji Łotwy.
 
 ## Polska - biznes i rynki
-- Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym, najniższym od kwietnia 2022 roku poziomie.
-- Sejm przyjął projekt ustawy budżetowej na 2027 rok, przewidujący dochody 696,4 mld zł, wydatki 977,6 mld zł oraz deficyt do 281,2 mld zł.
-- Zapowiedziany na 2028 rok "Wiedźmin 4" od CD Projekt RED zgromadził ponad 2 miliony zapisów na listach życzeń zaledwie w 5 dni od ich uruchomienia.
-- Kurs Grupy Kęty mocno zniżkował o 9,8% po tym, jak szacunki wyników spółki za IV kwartał okazały się niższe od konsensusu.
+- Rada Polityki Pieniężnej w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, co oznacza brak zmian do końca 2026 roku.
+- Sejm przyjął projekt ustawy budżetowej na 2027 rok z prognozowanymi dochodami 696,4 mld zł i deficytem nie większym niż 281,2 mld zł.
 - Wskaźnik PMI dla polskiego sektora wytwórczego w listopadzie wzrosł powyżej 50 punktów, osiągając najwyższy poziom od 20 miesięcy.
+- Główny Urząd Statystyczny podał, że mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto.
+- ING Bank Śląski zdecydował o przedterminowej spłacie pożyczki NPS o wartości 1,5 mld euro, zaplanowanej na 22 grudnia 2026 roku.
+- Stadion Narodowy w Warszawie zmieni nazwę na Orlen Narodowy w ramach nowej, wieloletniej umowy sponsorskiej.
 
 ## Co obserwować dziś
-Dziś inwestorzy i analitycy na rynkach skupią się na globalnych reakcjach na decyzje banków centralnych oraz danych makroekonomicznych w kraju i na świecie.
+Dziś warto obserwować reakcje rynków na decyzję RPP o utrzymaniu stóp procentowych, doniesienia wokół cyberataku na infrastrukturę Orlenu oraz kursy walut w obliczu umacniającego się dolara.
 
 ---
 
@@ -50,44 +53,44 @@ Dziś inwestorzy i analitycy na rynkach skupią się na globalnych reakcjach na 
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| 19.12-20.12 (za 3 dni) | 🟡 72 | 🟠 46 | 🔴 13 | **Warszawa** |
-| 26.12-27.12 (za 10 dni) | 🔴 22 | 🔴 22 | 🟢 80 | **Limone sul Garda** |
+| 19.12-20.12 (za 2 dni) | 🟡 72 | 🟠 46 | 🔴 13 | **Warszawa** |
+| 26.12-27.12 (za 9 dni) | 🟠 50 | 🔴 34 | 🟢 86 | **Limone sul Garda** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-W najbliższy weekend (19-19.12) na jazdę e-MTB najlepiej wybrać się do Warszawy, gdzie prognoza oceniana jest na 72/100 przy suchych szlakach i braku opadów. W Szczyrku warunki będą średnie (ocena 40-52/100) z powodu bardzo silnych porywów wiatru do 76 km/h, natomiast w Limone sul Garda panują słabe warunki (ocena 9-17/100) ze względu na obfite opady deszczu i błotniste szlaki. W kolejny weekend (26-27.12) sytuacja drastycznie się odwraca i to Limone sul Garda zapewnia świetne warunki (ocena 80/100, suche szlaki), podczas gdy w Warszawie i Szczyrku pojawia się śnieg, mróz oraz ocena od 0 do 45/100. Głównymi ryzykami w tym okresie są chłód skracający zasięg baterii, silny wiatr, oblodzenia oraz szybko zapadający ciemny dzień. Należy pamiętać, że pewność prognoz na odległy weekend 26-27.12 jest niska lub orientacyjna.
+Najlepszym wyborem na najbliższy weekend (19.12-20.12) jest Warszawa ze średnią oceną 72/100 (suche szlaki, brak flag ryzyka), podczas gdy Szczyrk notuje średnie oceny (40-52/100) z silnym wiatrem, a Limone sul Garda słabe oceny (9-17/100) z powodu opadów i błotnistych szlaków. W kolejny weekend (26.12-27.12) sytuacja się zmienia i to Limone sul Garda staje się świetnym kierunkiem (oceny 80-92/100, suche szlaki), podczas gdy w Polsce dominują ujemne temperatury, zamarznięte lub śliskie szlaki, mżawka i śnieg. Główne ryzyka obejmują chłód obniżający zasięg baterii, oblodzenia (ice) oraz silny wiatr w górach. Należy pamiętać, że pewność prognoz na odległy weekend (26-27 grudnia) jest niska, a dla wybranych dni ma charakter średni.
 
 ## Szczegóły weekendów
 
-### Weekend 19.12-20.12 (za 3 dni)
+### Weekend 19.12-20.12 (za 2 dni)
 
 - **Warszawa**
-  - **Sobota 19.12** - 🟡 **72/100** (dobrze) · Pochmurno 🔋chłód · 3...6°C · opad 0.0 mm (15%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: wysoka
-  - **Niedziela 20.12** - 🟡 **72/100** (dobrze) · Pochmurno · 3...7°C · opad 0.0 mm (13%) · porywy 34 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: wysoka
+  - **Sobota 19.12** - 🟡 **72/100** (dobrze) · Pochmurno · 3...7°C · opad 0.0 mm (16%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
+  - **Niedziela 20.12** - 🟡 **72/100** (dobrze) · Pochmurno · 4...7°C · opad 0.0 mm (10%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: wysoka
 
 - **Szczyrk**
-  - **Sobota 19.12** - 🟠 **40/100** (średnio) · Pochmurno 🔋chłód 💨 · 5...7°C · opad 0.0 mm (3%) · porywy 75 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:44 · pewność: wysoka
-  - **Niedziela 20.12** - 🟠 **52/100** (średnio) · Lekka mżawka 💨 · 3...9°C · opad 0.1 mm (16%) · porywy 76 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: średnia
+  - **Sobota 19.12** - 🟠 **40/100** (średnio) · Pochmurno 🔋chłód 💨 · 5...7°C · opad 0.0 mm (4%) · porywy 77 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:44 · pewność: wysoka
+  - **Niedziela 20.12** - 🟠 **52/100** (średnio) · Pochmurno 💨 · 4...9°C · opad 0.0 mm (9%) · porywy 80 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: średnia
 
 - **Limone sul Garda**
-  - **Sobota 19.12** - 🔴 **9/100** (słabo) · Słaby deszcz · 8...11°C · opad 11.8 mm (96%) · porywy 31 km/h · szlaki: błotniste · okno bez deszczu: 09:00-16:00 · zachód 16:34 · pewność: średnia
-  - **Niedziela 20.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 8...11°C · opad 33.1 mm (100%) · porywy 27 km/h · szlaki: błotniste · okno bez deszczu: brak suchego okna · zachód 16:34 · pewność: niska
+  - **Sobota 19.12** - 🔴 **9/100** (słabo) · Słabe przelotne opady · 8...11°C · opad 16.7 mm (99%) · porywy 32 km/h · szlaki: błotniste · okno bez deszczu: 10:00-16:00 · zachód 16:34 · pewność: średnia
+  - **Niedziela 20.12** - 🔴 **17/100** (słabo) · Przelotne opady · 8...10°C · opad 27.9 mm (100%) · porywy 30 km/h · szlaki: błotniste · okno bez deszczu: brak suchego okna · zachód 16:34 · pewność: średnia
 
-### Weekend 26.12-27.12 (za 10 dni)
+### Weekend 26.12-27.12 (za 9 dni)
 
 - **Warszawa**
-  - **Sobota 26.12** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód · -0...2°C · opad 2.8 mm (15%) · porywy 32 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: niska
-  - **Niedziela 27.12** - 🟠 **43/100** (średnio) (orientacyjnie) · Lekka mżawka 🧊 🔋chłód · -1...2°C · opad 0.2 mm (16%) · porywy 26 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
+  - **Sobota 26.12** - 🟠 **50/100** (średnio) (orientacyjnie) · Lekka mżawka 🧊 🔋chłód · -0...3°C · opad 0.4 mm (19%) · porywy 19 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
+  - **Niedziela 27.12** - 🟠 **50/100** (średnio) (orientacyjnie) · Słaby śnieg 🧊 🔋chłód · -1...2°C · opad 0.8 mm (19%) · porywy 20 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: niska
 
 - **Szczyrk**
-  - **Sobota 26.12** - 🔴 **0/100** (słabo) (orientacyjnie) · Umiarkowany śnieg ❄️ 🧊 🔋chłód · -5...-2°C · opad 1.5 mm (29%) · porywy 35 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: niska
-  - **Niedziela 27.12** - 🟠 **45/100** (średnio) (orientacyjnie) · Pochmurno 🧊 🔋chłód · -4...-0°C · opad 0.0 mm (22%) · porywy 24 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: niska
+  - **Sobota 26.12** - 🔴 **23/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód · -3...-1°C · opad 1.7 mm (29%) · porywy 21 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: niska
+  - **Niedziela 27.12** - 🟠 **45/100** (średnio) (orientacyjnie) · Mżawka 🧊 🔋chłód · -5...-0°C · opad 0.0 mm (23%) · porywy 17 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 26.12** - 🟢 **80/100** (świetnie) (orientacyjnie) · Lekka mżawka · 3...7°C · opad 0.0 mm (16%) · porywy 26 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
-  - **Niedziela 27.12** - 🟢 **80/100** (świetnie) (orientacyjnie) · Słaby deszcz 🔋chłód · 2...7°C · opad 0.0 mm (26%) · porywy 28 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: niska
+  - **Sobota 26.12** - 🟢 **92/100** (świetnie) (orientacyjnie) · Mgła · 4...10°C · opad 0.0 mm (7%) · porywy 25 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
+  - **Niedziela 27.12** - 🟢 **80/100** (świetnie) (orientacyjnie) · Lekka mżawka 🔋chłód · 4...6°C · opad 0.0 mm (13%) · porywy 26 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: niska
 
 ## Najbliższe 7 dni
 
@@ -96,46 +99,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| śr 16.12 | Lekka mżawka 🔋chłód | 2...6°C | 0.7 mm (56%) | 31 km/h | lekko wilgotne | 🟡 67 | średnia |
-| czw 17.12 | Pochmurno 🧊 🔋chłód | -0...4°C | 0.0 mm (0%) | 24 km/h | lekko wilgotne | 🟠 55 | wysoka |
-| pt 18.12 | Pochmurno 🧊 🔋chłód | -1...3°C | 0.0 mm (12%) | 31 km/h | suche | 🟠 47 | wysoka |
-| sob 19.12 | Pochmurno 🔋chłód | 3...6°C | 0.0 mm (15%) | 33 km/h | suche | 🟡 72 | wysoka |
-| niedz 20.12 | Pochmurno | 3...7°C | 0.0 mm (13%) | 34 km/h | suche | 🟡 72 | wysoka |
-| pon 21.12 | Lekka mżawka | 6...8°C | 2.1 mm (28%) | 36 km/h | lekko wilgotne | 🟡 69 | wysoka |
-| wt 22.12 | Mżawka 🔋chłód | 5...7°C | 4.0 mm (26%) | 16 km/h | mokre, błoto miejscami | 🔴 38 | średnia |
+| czw 17.12 | Pochmurno 🔋chłód | 0...4°C | 0.0 mm (0%) | 26 km/h | lekko wilgotne | 🟡 65 | wysoka |
+| pt 18.12 | Pochmurno 🧊 🔋chłód | -1...4°C | 0.0 mm (14%) | 30 km/h | suche | 🟠 55 | wysoka |
+| sob 19.12 | Pochmurno | 3...7°C | 0.0 mm (16%) | 33 km/h | suche | 🟡 72 | średnia |
+| niedz 20.12 | Pochmurno | 4...7°C | 0.0 mm (10%) | 33 km/h | suche | 🟡 72 | wysoka |
+| pon 21.12 | Lekka mżawka | 6...9°C | 0.9 mm (36%) | 33 km/h | suche | 🟡 79 | średnia |
+| wt 22.12 | Słaby deszcz | 5...7°C | 2.0 mm (42%) | 34 km/h | lekko wilgotne | 🟠 57 | niska |
+| śr 23.12 | Mżawka 🔋chłód | 5...5°C | 0.6 mm (30%) | 24 km/h | lekko wilgotne | 🟡 75 | niska |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| śr 16.12 | Lekka mżawka 🔋chłód 💨 | 0...4°C | 0.2 mm (27%) | 53 km/h | mokre, błoto miejscami | 🔴 33 | średnia |
-| czw 17.12 | Pochmurno 🧊 🔋chłód 💨 | -2...3°C | 0.0 mm (0%) | 51 km/h | lekko wilgotne | 🔴 35 | średnia |
-| pt 18.12 | Pochmurno 🧊 🔋chłód 💨 | -1...6°C | 0.0 mm (2%) | 86 km/h | suche | 🔴 30 | średnia |
-| sob 19.12 | Pochmurno 🔋chłód 💨 | 5...7°C | 0.0 mm (3%) | 75 km/h | suche | 🟠 40 | wysoka |
-| niedz 20.12 | Lekka mżawka 💨 | 3...9°C | 0.1 mm (16%) | 76 km/h | suche | 🟠 52 | średnia |
-| pon 21.12 | Lekka mżawka 💨 | 4...8°C | 1.6 mm (43%) | 58 km/h | suche | 🟠 57 | niska |
-| wt 22.12 | Słaby deszcz 🔋chłód | 2...4°C | 9.6 mm (38%) | 17 km/h | mokre, błoto miejscami | 🔴 0 | niska |
+| czw 17.12 | Pochmurno 🧊 🔋chłód 💨 | -2...3°C | 0.0 mm (0%) | 52 km/h | lekko wilgotne | 🔴 35 | średnia |
+| pt 18.12 | Pochmurno 🧊 🔋chłód 💨 | -2...6°C | 0.0 mm (3%) | 76 km/h | suche | 🔴 30 | wysoka |
+| sob 19.12 | Pochmurno 🔋chłód 💨 | 5...7°C | 0.0 mm (4%) | 77 km/h | suche | 🟠 40 | wysoka |
+| niedz 20.12 | Pochmurno 💨 | 4...9°C | 0.0 mm (9%) | 80 km/h | suche | 🟠 52 | średnia |
+| pon 21.12 | Lekka mżawka 💨 | 3...8°C | 1.4 mm (50%) | 62 km/h | suche | 🔴 37 | niska |
+| wt 22.12 | Słaby deszcz 🔋chłód | 2...4°C | 5.3 mm (53%) | 34 km/h | mokre, błoto miejscami | 🔴 15 | niska |
+| śr 23.12 | Słaby deszcz 🔋chłód | 1...3°C | 2.7 mm (49%) | 18 km/h | mokre, błoto miejscami | 🟠 43 | niska |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| śr 16.12 | Pochmurno | 6...11°C | 0.0 mm (1%) | 15 km/h | suche | 🟢 92 | średnia |
-| czw 17.12 | Gęsta mżawka | 8...10°C | 0.9 mm (88%) | 13 km/h | suche | 🟢 87 | niska |
-| pt 18.12 | Słabe przelotne opady | 8...10°C | 32.0 mm (100%) | 28 km/h | błotniste | 🔴 17 | średnia |
-| sob 19.12 | Słaby deszcz | 8...11°C | 11.8 mm (96%) | 31 km/h | błotniste | 🔴 9 | średnia |
-| niedz 20.12 | Słabe przelotne opady | 8...11°C | 33.1 mm (100%) | 27 km/h | błotniste | 🔴 17 | niska |
-| pon 21.12 | Pochmurno | 6...11°C | 0.9 mm (68%) | 25 km/h | błotniste | 🟡 72 | niska |
-| wt 22.12 | Lekka mżawka | 5...9°C | 0.5 mm (34%) | 31 km/h | błotniste | 🟡 64 | niska |
+| czw 17.12 | Mżawka | 8...10°C | 1.8 mm (90%) | 12 km/h | suche | 🟡 77 | niska |
+| pt 18.12 | Przelotne opady | 7...10°C | 31.9 mm (100%) | 28 km/h | błotniste | 🔴 17 | niska |
+| sob 19.12 | Słabe przelotne opady | 8...11°C | 16.7 mm (99%) | 32 km/h | błotniste | 🔴 9 | średnia |
+| niedz 20.12 | Przelotne opady | 8...10°C | 27.9 mm (100%) | 30 km/h | błotniste | 🔴 17 | średnia |
+| pon 21.12 | Mgła | 7...10°C | 1.1 mm (62%) | 23 km/h | błotniste | 🟡 62 | niska |
+| wt 22.12 | Lekka mżawka | 6...9°C | 0.6 mm (37%) | 30 km/h | błotniste | 🟡 72 | średnia |
+| śr 23.12 | Słaby deszcz | 5...10°C | 0.0 mm (36%) | 36 km/h | mokre, błoto miejscami | 🟡 77 | średnia |
 
 ## Nowości ze świata e-MTB
 
-- Scott wprowadził nowy model Voltage LE 2027 z silnikiem Avinox M2S i baterią 800 Wh, odchodząc od całkowicie ukrytych damperów na rzecz łatwiejszego serwisowania.
-- Amerykańska marka Revel zaprezentowała ReRun V2 2027 – e-enduro z napędem Avinox, podwajając dotychczasową pojemność baterii i startując od ceny 8999 euro.
-- Propain wydał oficjalne ostrzeżenie i wycofanie niektórych ram Spindrift 5 AL w rozmiarach S i M ze względu na ryzyko pęknięć przy spawze główki ramy.
-- Przeprowadzono testy porównawcze mobilnych myjek ciśnieniowych Kärcher OC 7-18 oraz lżejszego modelu Compact Adventure pod kątem skuteczności czyszczenia rowerów z błota.
+- SCOTT zaprezentował nowy model Voltage LE 2027 z pełną mocą, silnikiem Avinox M2S, baterią 800 Wh oraz łatwo dostępnym damperiakiem.
+- Amerykańska marka Revel wprowadziła model ReRun V2 2027 – enduro eMTB napędzane silnikiem Avinox, wycenione od 8 999 euro.
+- PROPAIN wydał ostrzeżenie i wycofanie niektórych ram Spindrift 5 AL w rozmiarach S i M z powodu ryzyka pęknięć przy spawie główki ramy.
+- Przypomniano cztery kluczowe porady dotyczące jazdy na e-bike'u zimą, radzące sobie z krótkimi dniami, zimnymi dłońmi i błotem.
 
 ## Jak liczymy prognozę
 
