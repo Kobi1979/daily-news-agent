@@ -1,48 +1,51 @@
-# Briefing z 19.12.2026
+# Briefing z 20.12.2026
 
-## POGODA - Warszawa, 19.12.2026
+## POGODA - Warszawa, 20.12.2026
 
 - Pochmurno
-- Temperatura: 4°C do 8°C (odczuwalna 0°C do 5°C)
-- Opady: 0.0 mm, prawdopodobieństwo do 25%
-- Wiatr: do 17 km/h, w porywach 31 km/h
+- Temperatura: 5°C do 8°C (odczuwalna 2°C do 4°C)
+- Opady: 0.0 mm, prawdopodobieństwo do 5%
+- Wiatr: do 18 km/h, w porywach 34 km/h
 - Indeks UV: 1
-- Wschód słońca: 07:41, zachód: 15:24
+- Wschód słońca: 07:42, zachód: 15:24
 
 ---
 
 ## Rynki światowe
-- Bank Japonii po raz trzeci w tym roku podniósł stopy procentowe, kończąc rok z największą liczbą podwyżek od 1989 roku.
-- Wycena rynkowa Anthropic przekroczyła 2 miliardy dolarów po gwałtownym wzroście cen akcji, co stawia firmę w gronie zaledwie siedmiu amerykańskich spółek z takim progiem kapitalizacji.
-- Kradzieże kryptowalut przekroczyły historyczny poziom 9 miliardów dolarów, przy czym duża część strat wiąże się z napadem na giełdę Binance na kwotę 6,3 miliarda dolarów.
-- Prezes Nowojorskiego Banku Rezerw Federalnych Williams stwierdził, że napędzana sztuczną inteligencją inflacja prawdopodobnie będzie wymagała wyższych stóp procentowych.
-- Akcje spółek konopnych zanotowały silny spadek (w tym ETF o 25%) po tym, jak sędzia DEA zarekomendował brak zmiany klasyfikacji marihuany rekreacyjnej.
-- Platforma handlowa Thinkorswim należąca do Charles Schwab doświadczyła awarii technicznej, co potwierdziła sama spółka.
+- Bank Japonii (BoJ) podniósł stopy procentowe po raz trzeci w tym roku, kończąc go z największą liczbą podwyżek od 1989 roku w celu kontrolowania inflacji.
+- Prezes Fed z Nowego Jorku, Williams, oraz Goolsbee z Fed w Chicago ostrzegają, że napędzana przez sztuczną inteligencję presja inflacyjna może wymagać wyższych stóp procentowych.
+- JPMorgan Chase wyposaża blisko 11 000 doradców ds. zamożności w ponad 25 agentów AI naśladujących zachowania czołowych bankierów.
+- Platforma tradingowa Thinkorswim należąca do Charlesa Schwaba zmagała się z awarią wersji desktopowej.
+- U.S. Attorney Jeanine Pirro oskarżyła JPMorgan Chase i Capital One o „debanking” Donalda Trumpa i innych klientów z powodów politycznych i religijnych, zaznaczając jednak, że nie złamano prawa.
+- Analitycy Bank of America wskazują akcje cyberbezpieczeństwa jako tzw. "contra-AI trade", który ma zyskiwać niezależnie od tempa wydatków na sztuczną inteligencję.
+- Wzrasta popularność "retro tech" – 78% kupujących z pokolenia Z w okresie świątecznym poszukuje tradycyjnych, pozbawionych ekranów urządzeń, takich jak aparaty cyfrowe czy słuchawki przewodowe.
 
 ## Świat
-- Luigi Mangione został skazany na ponad 35 lat więzienia za zabójstwo dyrektora generalnego firmy medycznej Briana Thompsona.
-- Stany Zjednoczone zapowiedziały, że tysiące somalijskich uchodźców bez zielonej karty mogą zostać deportowane ze względu na "trwałe zagrożenie terrorystyczne".
-- Japonia zatwierdziła znaczący wzrost wydatków na obronę w odpowiedzi na silne poczucie kryzysu i uznanie Chin za swoje "największe wyzwanie strategiczne".
-- Ukraina przeprowadziła ataki na rosyjski most prowadzący na Krym, co doprowadziło do tymczasowego zawieszenia połączeń kolejowych.
-- Gwałtowne powodzi wywołane przez burze związane z zjawiskiem El Niño spowodowały śmierć 11 osób i pozostawiły wielu zaginionych w zachodnim Ekwadorze.
+- Tysiące osób wyszło na ulice Tel Awiwu w proteście, a były premier Benjamin Netanyahu i Eisenkot deklarują, że rząd "nie podda się", podczas gdy rząd Izraela wdraża nową ofensywę PR.
+- Serbia żąda międzynarodowego śledztwa w sprawie eksplozji w fabryce, w której zginęło 16 osób, przy czym pojawiają się doniesienia o powiązaniach z rosyjskimi szpiegami.
+- Jordania przeprowadziła masową egzekucję dziewięciu mężczyzn, w tym trzech skazanych za krwawy zamach na kościół.
+- Wiceprezydent USA JD Vance został wybuczany i zagłuszony przez protestujących podczas konserwatywnej konferencji AmericaFest w Arizonie.
+- Rumunia oskarżyła Rosję zaatakowanie trzech statków handlowych na wodach należących do kraju NATO, co zwiększa obawy w Europie.
 
 ## Polska - ogólne
-- Silny wiatr (halny) szaleje na południu Polski; w miejscowości Palcza drzewo spadło na przejeżdżający samochód, a strażacy notują liczne interwencje.
-- Prezydent Karol Nawrocki w wywiadzie odniósł się do doniesień medialnych ws. powoływania się na wpływy w celu uzyskania ułaskawień, nazywając je "jednocześnie śmiesznymi i tragicznymi" i zapewniając o swojej niezależności w tej kwestii.
-- Główny Inspektorat Sanitarny (GIS) wydał pilne ostrzeżenie przed wykryciem bakterii *Listeria monocytogenes* w filetach śledziowych w oleju.
-- Sejm przegłosował poprawkę Senatu do ustawy znoszącej dwukadencyjność w samorządach, zgodnie z którą zniesienie limitu ma objąć dopiero wybory zarządzone po wejściu w życie nowych przepisów.
-- Śledczy badający sprawę zamachu w Krakowie zwrócili się o pomoc do europejskich oddziałów operatorów mediów społecznościowych w Irlandii, chcąc dotrzeć do skasowanych treści zamachowca.
+- Minister koordynator służb specjalnych Tomasz Siemoniak ujawnił w rozmowie z "New York Times", że Rosja zatrudnia w Polsce tanich, "jednorazowych agentów" do działań sabotażowych.
+- Rządowe Centrum Bezpieczeństwa (RCB) wydało, a po ok. 13 minutach odwołało, alerty przed zagrożeniem atakiem z powietrza dla pięciu powiatów w woj. lubelskim i ośmiu w podkarpackim.
+- W Chrząblicach rolnici stworzyli niezwykłą, widoczną z drona instalację świątecznej choinki ułożonej z kilkudziesięciu traktorów.
+- W programie "Śniadanie Rymanowskiego" ostro dyskutowano m.in. o rezygnacji Jerzego Owsiaka oraz aktualnej sytuacji politycznej w kraju.
+- Były prezydent Bronisław Komorowski skrytykował słowa marszałka Włodzimierza Czarzastego o "świętach grudniowych", przypominając o Bożym Narodzeniu, a Leszek Miller skrytykował Sejm za obniżenie budżetu Kancelarii Prezydenta.
+- Stołeczna policja zatrzymała w powiecie pruszkowskim 17-letniego obywatela Ukrainy podejrzewanego o działalność wywiadowczą i przygotowywanie aktów dywersji.
 
 ## Polska - biznes i rynki
 - Sejm przyjął projekt ustawy budżetowej na 2027 rok, przewidujący dochody na poziomie 696,4 mld zł, wydatki 977,6 mld zł oraz deficyt nie większy niż 281,2 mld zł.
-- Rada Polityki Pieniężnej (RPP) w grudniu pozostawiła stopy procentowe na niezmienionym poziomie, najniższym od kwietnia 2022 roku.
-- Polska Spółka Gazownictwa przyjęła strategiczny plan rozwoju na lata 2026-2035, zakładający 29 mld zł nakładów inwestycyjnych i 170 tys. nowych przyłączeń.
-- Narodowy Bank Polski (NBP) w raporcie o stabilności systemu finansowego wskazał, że ogólna ocena ryzyka systemowego pogorszyła się, głównie przez wzrost znaczenia ryzyka ICT.
-- Orlen poinformował o przywróceniu działania wszystkich baz paliwowych dotkniętych wcześniejszym cyberatakiem oraz o wznowieniu obsługi kart na stacjach.
-- Mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto, będąc o 18,1 proc. niższą od przeciętnego wynagrodzenia, jak podał GUS.
+- Rada Polityki Pieniężnej (RPP) pozostawiła grudniowe stopy procentowe na niezmienionym poziomie, najniższym od kwietnia 2022 roku.
+- Orlen pomyślnie przywrócił działanie wszystkich baz paliwowych dotkniętych czwartkowym cyberatakiem, a stacje ponownie obsługują płatności kartą.
+- GUS podał, że mediana wynagrodzeń w Polsce w czerwcu 2026 roku wyniosła 7574,76 zł brutto, będąc o 18,1% niższą od przeciętnego wynagrodzenia.
+- Polska gospodarka dogoniła Japonię, co zauważa "Financial Times", podkreślając stały wzrost kraju i perspektywę wyprzedzenia Wielkiej Brytanii.
+- PZU sfinalizowało emisję obligacji podporządkowanych o wartości 3 mld zł przy popycie przekraczającym 3,75 mld zł, a Polska Spółka Gazownictwa przyjęła strategię z 29 mld zł inwestycji do 2035 roku.
+- Na globalnym rynku kryptowalut doszło do załamania – kurs Bitcoina spadł poniżej 50 tys. dolarów po raz pierwszy od ponad dwóch lat, napędzany m.in. obawami przed cyberzagrożeniami ze strony AI.
 
 ## Co obserwować dziś
-Dziś warto obserwować reakcje rynków na krajowe dane makroekonomiczne oraz doniesienia dotyczące stabilności systemów IT po niedawnych cyberatakach.
+Obserwuj dalsze doniesienia dotyczące reagowania instytucji państwowych na wzmożoną falę cyberataków oraz reakcje rynków finansowych na decyzje banków centralnych.
 
 ---
 
@@ -52,44 +55,41 @@ Dziś warto obserwować reakcje rynków na krajowe dane makroekonomiczne oraz do
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| 19.12-20.12 (dziś) | 🟢 82 | 🟠 46 | 🔴 21 | **Warszawa** |
-| 26.12-27.12 (za 7 dni) | 🟡 72 | 🟠 42 | 🟢 92 | **Limone sul Garda** |
+| niedziela 20.12 (dziś) | 🟢 84 | 🟠 52 | 🔴 17 | **Warszawa** |
+| 26.12-27.12 (za 6 dni) | 🟡 74 | 🔴 0 | 🟢 84 | **Limone sul Garda** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-Werdykt dla właściciela e-MTB na nadchodzące weekendy wskazuje, że w najbliższy weekend (19-12-20.12) najlepiej jechać do Warszawy, gdzie warunki są oceniane jako dobre i świetne (oceny 79-84) przy suchych szlakach, podczas gdy w Szczyrku występuje wysokie ryzyko silnego wiatru (porywy do 82 km/h) i chłodu, a w Limone sul Garda szlaki są błotniste przy opadach deszczu. W kolejny weekend (26.12-27.12) sytuacja drastycznie się zmienia i najlepszym kierunkiem staje się Limone sul Garda z ocenami 84-100 i suchymi szlakami, podczas gdy w Szczyrku prognozowany jest m.in. chłód i błoto miejscami (oceny 35-50), a w Warszawie pojawią się mżawka i wiatr. Główne ryzyka obejmują silny wiatr, chłód wpływający negatywnie na zasięg baterii, błoto na szlakach, ryzyko burz oraz krótki dzień ograniczający czas jazdy. Należy uczciwie zaznaczyć, że pewność prognoz waha się od niskiej do średniej, przez co dane mają charakter orientacyjny.
+W najbliższy weekend (niedziela 20.12) najlepiej wybrać Warszawę (ocena 84/100, suche szlaki, temp. 4...8°C, okno 08:00-15:00), podczas gdy w Szczykcie występuje silny wiatr (flaga 💨, ocena 52/100), a w Limone sul Garda szlaki są błotniste i występują opady (17/100). W kolejny weekend (26.12-27.12) najlepszym wyborem będzie Limone sul Garda w sobotę z oceną 100/100 i suchymi szlakami, choć w niedzielę pojawią się mżawki (69/100). W Szczyrku w dniach 26-27.12 panują fatalne warunki (ocena 0/100) ze śniegiem, lodem i chłodem, a w Warszawie oceny wynoszą odpowiednio 74/100 i 67/100 przy lekkim deszczu i mżawce. Głównymi ryzykami zimowych tras są chłód skracający zasięg baterii, ryzyko oblodzenia i śniegu, błoto oraz bardzo krótki dzień. Należy uczciwie zaznaczyć, że pewność prognoz na kolejne dni (26-27.12) jest przeważnie niska.
 
 ## Szczegóły weekendów
 
-### Weekend 19.12-20.12 (dziś)
+### Weekend niedziela 20.12 (dziś)
 
 - **Warszawa**
-  - **Sobota 19.12** - 🟡 **79/100** (dobrze) · Lekka mżawka · 4...8°C · opad 0.2 mm (8%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
-  - **Niedziela 20.12** - 🟢 **84/100** (świetnie) · Pochmurno · 4...9°C · opad 0.0 mm (8%) · porywy 36 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
+  - **Niedziela 20.12** - 🟢 **84/100** (świetnie) · Pochmurno · 4...8°C · opad 0.0 mm (5%) · porywy 35 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:24 · pewność: średnia
 
 - **Szczyrk**
-  - **Sobota 19.12** - 🟠 **40/100** (średnio) · Pochmurno 🔋chłód 💨 · 5...7°C · opad 0.0 mm (3%) · porywy 73 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:44 · pewność: wysoka
-  - **Niedziela 20.12** - 🟠 **52/100** (średnio) · Lekka mżawka 💨 · 5...9°C · opad 0.0 mm (12%) · porywy 82 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: średnia
+  - **Niedziela 20.12** - 🟠 **52/100** (średnio) · Pochmurno 💨 · 4...10°C · opad 0.0 mm (4%) · porywy 85 km/h · szlaki: suche · okno bez deszczu: brak suchego okna · zachód 15:45 · pewność: wysoka
 
 - **Limone sul Garda**
-  - **Sobota 19.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 9...12°C · opad 11.5 mm (100%) · porywy 21 km/h · szlaki: błotniste · okno bez deszczu: 10:00-16:00 · zachód 16:34 · pewność: niska
-  - **Niedziela 20.12** - 🔴 **25/100** (słabo) · Słabe przelotne opady · 9...12°C · opad 18.0 mm (100%) · porywy 28 km/h · szlaki: błotniste · okno bez deszczu: brak suchego okna · zachód 16:34 · pewność: średnia
+  - **Niedziela 20.12** - 🔴 **17/100** (słabo) · Słabe przelotne opady · 9...12°C · opad 36.4 mm (100%) · porywy 26 km/h · szlaki: błotniste · okno bez deszczu: brak suchego okna · zachód 16:34 · pewność: średnia
 
-### Weekend 26.12-27.12 (za 7 dni)
+### Weekend 26.12-27.12 (za 6 dni)
 
 - **Warszawa**
-  - **Sobota 26.12** - 🟡 **77/100** (dobrze) · Lekka mżawka · 4...8°C · opad 1.2 mm (12%) · porywy 24 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
-  - **Niedziela 27.12** - 🟡 **67/100** (dobrze) (orientacyjnie) · Lekka mżawka 💨 · 4...8°C · opad 0.3 mm (19%) · porywy 50 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
+  - **Sobota 26.12** - 🟢 **80/100** (świetnie) · Słaby deszcz 🔋chłód · 2...5°C · opad 0.1 mm (21%) · porywy 27 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: niska
+  - **Niedziela 27.12** - 🟡 **67/100** (dobrze) · Lekka mżawka 🔋chłód · 1...5°C · opad 0.7 mm (23%) · porywy 37 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: niska
 
 - **Szczyrk**
-  - **Sobota 26.12** - 🔴 **35/100** (słabo) · Lekka mżawka 🔋chłód · 0...4°C · opad 1.8 mm (32%) · porywy 32 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: niska
-  - **Niedziela 27.12** - 🟠 **50/100** (średnio) (orientacyjnie) · Przelotny śnieg 🔋chłód · 1...4°C · opad 0.1 mm (22%) · porywy 42 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: niska
+  - **Sobota 26.12** - 🔴 **0/100** (słabo) · Słabe przelotne opady 🧊 🔋chłód · -1...4°C · opad 5.7 mm (42%) · porywy 39 km/h · szlaki: błotniste · okno bez deszczu: 11:00-15:00 · zachód 15:48 · pewność: niska
+  - **Niedziela 27.12** - 🔴 **0/100** (słabo) · Umiarkowany śnieg ❄️ 🧊 🔋chłód · -2...1°C · opad 7.0 mm (35%) · porywy 33 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: średnia
 
 - **Limone sul Garda**
-  - **Sobota 26.12** - 🟢 **100/100** (świetnie) · Pochmurno · 6...13°C · opad 0.0 mm (1%) · porywy 26 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
-  - **Niedziela 27.12** - 🟢 **84/100** (świetnie) (orientacyjnie) · Mżawka · 5...9°C · opad 0.0 mm (5%) · porywy 34 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: średnia
+  - **Sobota 26.12** - 🟢 **100/100** (świetnie) · Pochmurno · 7...13°C · opad 0.0 mm (1%) · porywy 23 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
+  - **Niedziela 27.12** - 🟡 **69/100** (dobrze) · Mżawka · 7...11°C · opad 2.1 mm (13%) · porywy 32 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: niska
 
 ## Najbliższe 7 dni
 
@@ -98,46 +98,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| sob 19.12 | Lekka mżawka | 4...8°C | 0.2 mm (8%) | 33 km/h | suche | 🟡 79 | średnia |
-| niedz 20.12 | Pochmurno | 4...9°C | 0.0 mm (8%) | 36 km/h | suche | 🟢 84 | średnia |
-| pon 21.12 | Mżawka | 6...9°C | 2.3 mm (60%) | 36 km/h | lekko wilgotne | 🟡 69 | niska |
-| wt 22.12 | Mżawka | 5...7°C | 5.2 mm (69%) | 27 km/h | mokre, błoto miejscami | 🔴 38 | niska |
-| śr 23.12 | Lekka mżawka 🔋chłód | 4...6°C | 1.2 mm (28%) | 30 km/h | mokre, błoto miejscami | 🟠 50 | średnia |
-| czw 24.12 | Mżawka 🔋chłód | 3...5°C | 2.4 mm (34%) | 40 km/h | mokre, błoto miejscami | 🟠 50 | niska |
-| pt 25.12 | Lekka mżawka 🔋chłód | 4...6°C | 0.9 mm (27%) | 32 km/h | mokre, błoto miejscami | 🟡 60 | niska |
+| niedz 20.12 | Pochmurno | 4...8°C | 0.0 mm (5%) | 35 km/h | suche | 🟢 84 | średnia |
+| pon 21.12 | Mżawka | 5...9°C | 2.9 mm (63%) | 35 km/h | lekko wilgotne | 🟡 69 | niska |
+| wt 22.12 | Słaby deszcz 🔋chłód | 4...6°C | 10.6 mm (81%) | 23 km/h | mokre, błoto miejscami | 🔴 13 | średnia |
+| śr 23.12 | Mżawka 🔋chłód | 4...5°C | 2.6 mm (62%) | 31 km/h | błotniste | 🟠 42 | średnia |
+| czw 24.12 | Przelotny śnieg 🔋chłód | 3...6°C | 2.9 mm (50%) | 38 km/h | błotniste | 🟠 42 | średnia |
+| pt 25.12 | Słaby deszcz 🔋chłód | 3...6°C | 0.9 mm (43%) | 29 km/h | mokre, błoto miejscami | 🟡 68 | średnia |
+| sob 26.12 | Słaby deszcz 🔋chłód | 2...5°C | 0.1 mm (21%) | 27 km/h | lekko wilgotne | 🟢 80 | niska |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| sob 19.12 | Pochmurno 🔋chłód 💨 | 5...7°C | 0.0 mm (3%) | 73 km/h | suche | 🟠 40 | wysoka |
-| niedz 20.12 | Lekka mżawka 💨 | 5...9°C | 0.0 mm (12%) | 82 km/h | suche | 🟠 52 | średnia |
-| pon 21.12 | Przelotne opady 💨 | 4...8°C | 6.3 mm (79%) | 66 km/h | lekko wilgotne | 🔴 5 | niska |
-| wt 22.12 | Słaby deszcz 🔋chłód | 2...4°C | 8.7 mm (84%) | 28 km/h | błotniste | 🔴 0 | niska |
-| śr 23.12 | Lekka mżawka 🧊 🔋chłód | -1...2°C | 0.2 mm (40%) | 21 km/h | błotniste | 🔴 35 | niska |
-| czw 24.12 | Słaby śnieg 🧊 🔋chłód | -2...1°C | 1.6 mm (36%) | 24 km/h | mokre, błoto miejscami | 🔴 33 | średnia |
-| pt 25.12 | Słabe przelotne opady 🧊 🔋chłód | -1...2°C | 3.7 mm (44%) | 23 km/h | mokre, błoto miejscami | 🔴 13 | niska |
+| niedz 20.12 | Pochmurno 💨 | 4...10°C | 0.0 mm (4%) | 85 km/h | suche | 🟠 52 | wysoka |
+| pon 21.12 | Słaby deszcz 💨 | 4...8°C | 11.7 mm (84%) | 70 km/h | mokre, błoto miejscami | 🔴 0 | średnia |
+| wt 22.12 | Słaby deszcz 🔋chłód | 2...4°C | 9.8 mm (80%) | 18 km/h | błotniste | 🔴 0 | średnia |
+| śr 23.12 | Umiarkowany śnieg 🧊 🔋chłód | -0...3°C | 3.9 mm (70%) | 27 km/h | błotniste | 🔴 5 | niska |
+| czw 24.12 | Umiarkowany śnieg 🧊 🔋chłód 💨 | -0...2°C | 3.6 mm (51%) | 56 km/h | błotniste | 🔴 0 | niska |
+| pt 25.12 | Lekka mżawka 🔋chłód | 0...3°C | 4.0 mm (60%) | 24 km/h | błotniste | 🔴 15 | niska |
+| sob 26.12 | Słabe przelotne opady 🧊 🔋chłód | -1...4°C | 5.7 mm (42%) | 39 km/h | błotniste | 🔴 0 | niska |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| sob 19.12 | Słabe przelotne opady | 9...12°C | 11.5 mm (100%) | 21 km/h | błotniste | 🔴 17 | niska |
-| niedz 20.12 | Słabe przelotne opady | 9...12°C | 18.0 mm (100%) | 28 km/h | błotniste | 🔴 25 | średnia |
-| pon 21.12 | Pochmurno | 6...10°C | 1.2 mm (56%) | 21 km/h | błotniste | 🟡 62 | niska |
-| wt 22.12 | Pochmurno | 6...9°C | 0.0 mm (22%) | 22 km/h | błotniste | 🟡 77 | wysoka |
-| śr 23.12 | Częściowe zachmurzenie | 5...9°C | 0.0 mm (16%) | 30 km/h | mokre, błoto miejscami | 🟢 85 | niska |
-| czw 24.12 | Pochmurno | 4...9°C | 0.0 mm (4%) | 31 km/h | suche | 🟢 84 | średnia |
-| pt 25.12 | Pochmurno | 4...11°C | 0.0 mm (4%) | 25 km/h | suche | 🟢 92 | średnia |
+| niedz 20.12 | Słabe przelotne opady | 9...12°C | 36.4 mm (100%) | 26 km/h | błotniste | 🔴 17 | średnia |
+| pon 21.12 | Przelotne opady | 6...10°C | 12.3 mm (86%) | 30 km/h | błotniste | 🔴 17 | średnia |
+| wt 22.12 | Pochmurno | 5...10°C | 0.0 mm (15%) | 21 km/h | błotniste | 🟡 77 | wysoka |
+| śr 23.12 | Pochmurno | 5...9°C | 0.0 mm (1%) | 24 km/h | błotniste | 🟡 77 | średnia |
+| czw 24.12 | Pochmurno | 5...10°C | 0.0 mm (5%) | 28 km/h | lekko wilgotne | 🟢 92 | średnia |
+| pt 25.12 | Pochmurno | 6...12°C | 0.0 mm (5%) | 36 km/h | suche | 🟢 84 | średnia |
+| sob 26.12 | Pochmurno | 7...13°C | 0.0 mm (1%) | 23 km/h | suche | 🟢 100 | średnia |
 
 ## Nowości ze świata e-MTB
 
-- Amerykańska marka butikowa Revel zaprezentowała model ReRun V2 2027, rezygnując z lekkiego eMTB na rzecz enduro z silnikiem Avinox i baterią o podwójnej pojemności, startujący od 8999 euro.
-- SCOTT zaprezentował nowy model Voltage LE 2027, przekształcając dotychczasowy lekki rower z ukrytym damperem w konstrukcję pełnej mocy z silnikiem Avinox M2S i baterią 800 Wh.
-- Cztery praktyczne porady pomagają utrzymać e-bike'a w formie zimą, radząc jak radzić sobie z krótkimi dniami, zimnymi palcami i błotnistymi szlakami bez odstawiania roweru do hibernacji.
-- Wyniki plebiscytu Readers’ Choice Awards 2026 pokazały, że czytelnicy wybrali markę Specialized jako ulubioną, podczas gdy AMFLOW prowadzi w planach zakupowych na kolejny rower.
+- SCOTT zaprezentował nowy model Voltage LE 2027 jako pełnomocny rower z silnikiem Avinox M2S i baterią 800 Wh zamiast dotychczasowej lekkiej konstrukcji ze schowanym damperem.
+- Amerykańska marka butikowa Revel wydała model ReRun V2 2027 z systemem Avinox, rezygnując z koncepcji lekkiego e-MTB na rzecz enduro o cenie bazowej od 8 999 euro.
+- Italian engineering zaprezentowało trzecią generację amortyzatora EXT Era36 z nową kartridżem tłumiącym i hydrauliczną kontrolą dobicia.
+- Przypomniano o kampanii ostrzegawczej i wycofaniu z rynku wybranych ram PROPAIN Spindrift 5 AL w rozmiarach S i M ze względu na ryzyko pęknięć przy spawze główki ramy.
 
 ## Jak liczymy prognozę
 
