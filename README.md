@@ -1,46 +1,46 @@
-# Briefing z 25.12.2026
+# Briefing z 26.12.2026
 
-## POGODA - Warszawa, 25.12.2026
+## POGODA - Warszawa, 26.12.2026
 
-- Lekka mżawka
-- Temperatura: 3°C do 5°C (odczuwalna 0°C do 2°C)
-- Opady: 0.5 mm, prawdopodobieństwo do 27%
-- Wiatr: do 11 km/h, w porywach 21 km/h
-- Indeks UV: 0
-- Wschód słońca: 07:44, zachód: 15:27
+- Pochmurno
+- Temperatura: 1°C do 6°C (odczuwalna -3°C do 2°C)
+- Opady: 0.0 mm, prawdopodobieństwo do 1%
+- Wiatr: do 12 km/h, w porywach 23 km/h
+- Indeks UV: 1
+- Wschód słońca: 07:44, zachód: 15:28
 
 ---
 
 ## Rynki światowe
-- Imperial Brands przejmuje brytyjską giełdę: Producent papierosów Davidoff i e-papierosów Blu w ramach transakcji warta 30 mld GBP opuszcza indeks FTSE 100.
-- Zawieszenie broni w handlu USA-China: Stany Zjednoczone i Chiny zgodziły się na przedłużenie rozejmu handlowego o sześć miesięcy, pomimo rozważanych przez Trumpa ostrzejszych restrykcji na chipy.
-- Rekordowa grzywna w Korei Południowej: Sąd potwierdził ugodę rozwodową wartą 700 mln USD, kończąc wieloletnią batalię prawną prezesa SK Group.
-- Zakaz sprzedaży inteligentnych okularów Meta: Holenderski urząd zakazał dystrybucji urządzeń, powołując się na nieprawidłową ocenę prywatności; Meta zapowiedziała odwołanie.
-- Przejęcia na rynkach kapitałowych: Capital One przejmuje platformę Cars.com za około 993 mln USD, a giełdowe rynki przygotowują się do świątecznych zamknięć i zmian regulacyjnych.
+- Chiny ostrzegają przed globalnym chaosem gospodarczym w związku z amerykańską ustawą o chipach, a Trump przyznaje, że przepisy te mogłyby wywołać wojnę handlową na dużą skalę.
+- Brytyjski gigant tytoniowy Imperial Brands ma opuścić giełdę w Londynie w ramach przejęcia o wartości 30 mld GBP.
+- W Holandii zakazano sprzedaży inteligentnych okularów Meta z powodu obaw o ochronę prywatności, a spółka zapowiedziała odwołanie.
+- USA i Chiny uzgodniły przedłużenie rozejmu handlowego o sześć miesięcy, mimo że Trump rozważa zaostrzenie restrykcji dotyczących półprzewodników.
+- Wzrosła the demand na gotówkę w Kanadzie po ostrzeżeniach przed cyberatakami, które mogłyby zakłócić bankowość elektroniczną.
 
 ## Świat
-- Rozejm bożonarodzeniowy na Ukrainie: Rosja i Ukraina utrzymały świąteczne zawieszenie broni, choć Kreml sprzeciwia się jego przedłużeniu, a żołnierze pozostają w stanie gotowości.
-- Świąteczne burze w USA: Niezwykle trudne warunki pogodowe przyniosły chaos w lotnictwie oraz ostrzeżenia przed powodziami w USA i Kanadzie.
-- Zamach bombowy w Pakistanie: Co najmniej 19 osób zginęło w zamachu samobójczym podczas pogrzebu w prowincji Chajber Pachtunchwa.
-- Polityczny kryzys w Belgii: Król Filip zaapelował w świątecznym przemówieniu o zakończenie kryzysu i przedkładanie dobra wspólnego nad interesy partyjne po rezygnacji premiera.
-- Napięcia na granicy Sudanu i Etiopii: Sudańska armia starła się z bojownikami RSF, którzy mieli przekroczyć granicę z terytorium Etiopii.
+- Rosja wznowiła ataki na Ukrainę po wygaśnięciu rozejmu, w wyniku ostrzału w Kijowie zginęła jedna osoba, a 13 zostało rannych.
+- Boko Haram zabiło 56 żołnierzy z Czadu w pobliżu granicy z Nigeriem w regionie Jeziornego Czadu.
+- Minister obrony Japonii przyznał się do zaniedbań po śmierci młodego żołnierza, który miał zostać pobity na śmierć podczas treningu.
+- Burze w USA pozostawiły tysiące osób bez prądu i zakłóciły ruch lotniczy w dniu Bożego Narodzenia, powodując opóźnienia ponad 2700 lotów.
+- Zwolennicy usuniętej ze stanowiska premier Bangladesz Sheikh Hasiny protestują w związku z jej zapowiadanym powrotem, obawiając się przemocy.
 
 ## Polska - ogólne
-- Świąteczna tragedia drogowa: Dwóch mężczyzn zginęło, a dwie kobiety zostały ranne w wypadku samochodowym w Małopolsce po uderzeniu w słup sygnalizacji świetlnej przy DK94.
-- Pożar hali produkcyjnej w Bochni: Ponad 100 strażaków walczyło z trudnym pożarem o skomplikowanej konstrukcji budynku w nocy z Wigilii na pierwszy dzień świąt.
-- Zmienna pogoda i ostrzeżenia IMGW: Święta przyniosły deszcz, mgły, a w górach przyrost pokrywy śnieżnej nawet o 12 cm; IMGW ostrzega przed marznącymi opadami.
-- Groźny incydent w kościele: W małopolskiej miejscowości Skawica mężczyzna spadł z chóru z dużej wysokości, na miejscu interweniowało LPR i straż pożarna.
-- Sztab kryzysowy ws. COVID-19 na Lubelszczyźnie: Wojewoda zwołał sztab z powodu niemal 2,5-krotnego wzrostu zapadalności na koronawirusa w regionie w ciągu ostatnich czterech tygodni.
+- W pierwszy dzień świąt Bożego Narodzenia na polskich drogach zginęło 5 osób, 30 zostało rannych, a policja zatrzymała 191 nietrzeźwych kierowców.
+- W Mieszkowicach ksiądz ucierpiał po kontakcie z wodą święconą w kropielnicy; odczuł pieczenie palców, co wzbudziło podejrzenia obecności toksycznej substancji.
+- W tragicznym wypadku na autostradzie A1 w pobliżu Kiełbasina zginęła 36-letnia kobieta i jej 10-letni syn, a w szpitalu zmarł 35-letni ojciec.
+- IMGW wydał ostrzeżenia przed gęstą mgłą dla 11 województw, przewidując spadek widoczności poniżej 200 metrów.
+- Turyści utknęli na lotnisku w Zanzibarze; relacjonowany przez Jacea Góralskiego powracający z wakacji Polacy spędzili na podróży ponad 36 godzin w trudnych warunkach.
 
 ## Polska - biznes i rynki
-- Rekordowy przelew z KPO: Komisja Europejska wypłaciła Polsce 12,7 mld euro (blisko 60 mld zł) w ramach ostatniej płatności z Krajowego Planu Odbudowy.
-- Spadek udziału aut elektrycznych: Polska jest jedynym krajem UE, w którym w tym roku obniżył się udział elektryków w sprzedaży nowych samochodów.
-- Restrukturyzacja i kredyty wielkich spółek: Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi i Orlenem, a spółki R.Power pozyskały 76,7 mln zł kredytu na farmy fotowoltaiczne.
-- Słabsza koniunktura w NBP i RPP: Członkini RPP Joanna Tyrowicz wskazuje, że szanse na zysk NBP za 2026 rok nie są duże, co oznaczałoby piąty rok banku centralnego z rzędu na minusie.
-- Wzrost zadłużenia Skarbu Państwa: Według szacunkowych danych resortu finansów zadłużenie Polski na koniec listopada wzrosło do ok. 2,35 bln zł.
+- Komisja Europejska wypłaciła Polsce 12,7 mld euro (blisko 60 mld zł) w ramach ostatniej, rekordowej płatności z Krajowego Planu Odbudowy.
+- Zadłużenie Skarbu Państwa na koniec listopada wzrosło o 35 mld zł mdm i sięgnęło około 2,35 bln zł.
+- Grupa Azoty zawarła długoterminową umowę restrukturyzacji zadłużenia z instytucjami finansującymi oraz Orlenem do końca 2030 roku.
+- W 2025 roku nakłady na badania i rozwój w Polsce wyniosły 1,5 proc. PKB, co plasuje kraj poniżej średniej unijnej.
+- ZUS wydał ponad 1,7 mln zaświadczeń stażowych w odpowiedzi na blisko milion wniosków dotyczących doliczania do stażu pracy okresów innych niż umowa o pracę.
 
 ## Co obserwować dziś
-Dziś inwestorzy i obserwatorzy rynkowi śledzą końcowe akordy świątecznego handlu, płynność na walutach oraz napływające dane makroekonomiczne z rynków globalnych w przeddzień zamknięcia roku.
+Dalszy rozwój sytuacji pogodowej, warunki na drogach oraz powrót rynków finansowych po świątecznej przerwie.
 
 ---
 
@@ -50,44 +50,44 @@ Dziś inwestorzy i obserwatorzy rynkowi śledzą końcowe akordy świątecznego 
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| 26.12-27.12 (jutro) | 🟠 58 | 🔴 20 | 🟢 80 | **Limone sul Garda** |
-| 02.01-03.01 (za 8 dni) | 🔴 0 | 🔴 0 | 🟡 70 | **Limone sul Garda** |
+| 26.12-27.12 (dziś) | 🟡 66 | 🔴 22 | 🟢 88 | **Limone sul Garda** |
+| 02.01-03.01 (za 7 dni) | 🟠 54 | 🔴 23 | 🔴 32 | **Warszawa** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-Werdykt dla właściciela e-MTB: Najlepszym wyborem na nadchodzący weekend (26-27.12) jest Limone sul Garda, gdzie ocena wynosi do 92/100, panują temperatury 6-12°C, a suche szlaki zapewniają świetne warunki pomimo mgły i lekkiej mżawki w niedzielę. W Polsce (Warszawa, Szczyrk) warunki są słabe lub średnie, z błotem, mżawką, śniegiem i niskimi temperaturami obniżającymi zasięg baterii. W kolejny weekend (02-03.01) sytuacja ulegnie pogorszeniu wszędzie – w Warszawie i Szczyrku prognozy pokazują oceny 0/100 z powodu silnego wiatru, mrozów i opadów śniegu, podczas gdy Limone sul Garda utrzymuje w miarę dobre warunki (62-77/100) pomimo mokrych szlaków. Główne ryzyka to chłód skracający zasięg baterii, błoto, lód w górach oraz silne porywy wiatru. Należy pamiętać, że pewność prognoz na niedzielę oraz na kolejny weekend jest niska lub średnia, więc plany warto weryfikować na bieżąco.
+Najlepszym wyborem na ten weekend (26.12-27.12) jest Limone sul Garda, gdzie ocena jazdy wynosi 88-92/100, a szlaki są suche (pewność prognozy jest średnia). W Warszawie w sobotę warunki są świetne (80/100, pewność wysoka), ale w niedzielę pogoda pogarsza się do średniej (52/100). W Szczyrku jest słabo i błotniście (ocena 40/100 w sobotę i zaledwie 5/100 w niedzielę z przelotnym śniegiem i niską pewnością). W kolejny weekend (02.01-03.01) warunki znacznie spadają wszędzie: w Warszawie ocena wynosi 52-57/100 (śnieg, pewność niska/średnia), w Szczyrku 23/100 (słabo, śnieg i błoto, pewność niska/średnia), a w Limone sul Garda 22-42/100 (błotniste szlaki, niska pewność). Głównymi ryzykami są chłód wpływnący na zasięg baterii, lód i błoto na szlakach, silny wiatr oraz bardzo krótki dzień.
 
 ## Szczegóły weekendów
 
-### Weekend 26.12-27.12 (jutro)
+### Weekend 26.12-27.12 (dziś)
 
 - **Warszawa**
-  - **Sobota 26.12** - 🟡 **65/100** (dobrze) · Pochmurno 🔋chłód · 2...5°C · opad 0.0 mm (0%) · porywy 23 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: wysoka
-  - **Niedziela 27.12** - 🟠 **52/100** (średnio) · Lekka mżawka 🔋chłód · 1...4°C · opad 0.5 mm (21%) · porywy 36 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: średnia
+  - **Sobota 26.12** - 🟢 **80/100** (świetnie) · Pochmurno 🔋chłód · 2...5°C · opad 0.0 mm (0%) · porywy 22 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: wysoka
+  - **Niedziela 27.12** - 🟠 **52/100** (średnio) · Lekka mżawka 🔋chłód · 1...5°C · opad 0.3 mm (29%) · porywy 35 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:28 · pewność: wysoka
 
 - **Szczyrk**
-  - **Sobota 26.12** - 🟠 **40/100** (średnio) · Lekka mżawka 🧊 🔋chłód · -2...3°C · opad 0.0 mm (11%) · porywy 18 km/h · szlaki: błotniste · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: wysoka
-  - **Niedziela 27.12** - 🔴 **0/100** (słabo) · Umiarkowany śnieg 🧊 🔋chłód · -2...2°C · opad 3.4 mm (57%) · porywy 43 km/h · szlaki: błotniste · okno bez deszczu: 08:00-15:00 · zachód 15:49 · pewność: niska
+  - **Sobota 26.12** - 🟠 **40/100** (średnio) · Lekka mżawka 🧊 🔋chłód · -2...2°C · opad 0.0 mm (4%) · porywy 20 km/h · szlaki: błotniste · okno bez deszczu: 08:00-15:00 · zachód 15:48 · pewność: wysoka
+  - **Niedziela 27.12** - 🔴 **5/100** (słabo) · Przelotny śnieg 🧊 🔋chłód 💨 · -1...2°C · opad 2.8 mm (86%) · porywy 45 km/h · szlaki: błotniste · okno bez deszczu: 08:00-14:00 · zachód 15:49 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 26.12** - 🟢 **92/100** (świetnie) · Mgła · 7...12°C · opad 0.0 mm (1%) · porywy 14 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
-  - **Niedziela 27.12** - 🟡 **67/100** (dobrze) · Lekka mżawka 💨 · 6...10°C · opad 0.8 mm (35%) · porywy 46 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: niska
+  - **Sobota 26.12** - 🟢 **92/100** (świetnie) · Mgła · 7...11°C · opad 0.0 mm (0%) · porywy 15 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:37 · pewność: średnia
+  - **Niedziela 27.12** - 🟢 **84/100** (świetnie) · Pochmurno · 7...11°C · opad 0.0 mm (15%) · porywy 35 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:38 · pewność: średnia
 
-### Weekend 02.01-03.01 (za 8 dni)
+### Weekend 02.01-03.01 (za 7 dni)
 
 - **Warszawa**
-  - **Sobota 02.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🔋chłód 💨 · 0...5°C · opad 4.3 mm (17%) · porywy 62 km/h · szlaki: śnieg · okno bez deszczu: 08:00-12:00 · zachód 15:34 · pewność: średnia
-  - **Niedziela 03.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg 🔋chłód 💨 · 1...5°C · opad 4.2 mm (27%) · porywy 67 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 13:00-15:00 · zachód 15:35 · pewność: niska
+  - **Sobota 02.01** - 🟠 **57/100** (średnio) · Przelotny śnieg 🔋chłód · 1...4°C · opad 0.1 mm (19%) · porywy 44 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:34 · pewność: niska
+  - **Niedziela 03.01** - 🟠 **52/100** (średnio) (orientacyjnie) · Słaby śnieg 🔋chłód · 0...3°C · opad 0.3 mm (26%) · porywy 44 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:35 · pewność: średnia
 
 - **Szczyrk**
-  - **Sobota 02.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Lekka mżawka 🧊 🔋chłód 💨 · -4...3°C · opad 2.9 mm (24%) · porywy 81 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: brak suchego okna · zachód 15:54 · pewność: średnia
-  - **Niedziela 03.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód 💨 · -2...2°C · opad 2.2 mm (27%) · porywy 67 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 09:00-11:00 · zachód 15:55 · pewność: niska
+  - **Sobota 02.01** - 🔴 **23/100** (słabo) · Umiarkowany śnieg 🧊 🔋chłód 💨 · -4...1°C · opad 0.6 mm (22%) · porywy 48 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 09:00-15:00 · zachód 15:54 · pewność: średnia
+  - **Niedziela 03.01** - 🔴 **23/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód 💨 · -5...1°C · opad 0.5 mm (32%) · porywy 46 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:55 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 02.01** - 🟡 **62/100** (dobrze) (orientacyjnie) · Lekka mżawka · 6...9°C · opad 2.4 mm (22%) · porywy 41 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-16:00 · zachód 16:43 · pewność: niska
-  - **Niedziela 03.01** - 🟡 **77/100** (dobrze) (orientacyjnie) · Lekka mżawka · 6...9°C · opad 0.0 mm (20%) · porywy 34 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-16:00 · zachód 16:44 · pewność: niska
+  - **Sobota 02.01** - 🟠 **42/100** (średnio) · Gęsta mżawka · 2...8°C · opad 2.5 mm (20%) · porywy 37 km/h · szlaki: błotniste · okno bez deszczu: 08:00-16:00 · zachód 16:43 · pewność: niska
+  - **Niedziela 03.01** - 🔴 **22/100** (słabo) (orientacyjnie) · Słabe przelotne opady 🔋chłód · 3...5°C · opad 4.1 mm (19%) · porywy 39 km/h · szlaki: błotniste · okno bez deszczu: 14:00-16:00 · zachód 16:44 · pewność: niska
 
 ## Najbliższe 7 dni
 
@@ -96,46 +96,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pt 25.12 | Lekka mżawka 🔋chłód | 4...5°C | 0.0 mm (16%) | 17 km/h | mokre, błoto miejscami | 🟡 73 | średnia |
-| sob 26.12 | Pochmurno 🔋chłód | 2...5°C | 0.0 mm (0%) | 23 km/h | lekko wilgotne | 🟡 65 | wysoka |
-| niedz 27.12 | Lekka mżawka 🔋chłód | 1...4°C | 0.5 mm (21%) | 36 km/h | lekko wilgotne | 🟠 52 | średnia |
-| pon 28.12 | Przelotny śnieg 🔋chłód 💨 | 2...5°C | 2.7 mm (87%) | 48 km/h | lekko wilgotne | 🟠 45 | wysoka |
-| wt 29.12 | Lekka mżawka 🔋chłód 💨 | 4...6°C | 1.5 mm (60%) | 49 km/h | lekko wilgotne | 🟠 45 | niska |
-| śr 30.12 | Lekka mżawka | 5...7°C | 0.7 mm (18%) | 36 km/h | lekko wilgotne | 🟡 67 | średnia |
-| czw 31.12 | Lekka mżawka 🔋chłód | 2...6°C | 1.6 mm (42%) | 30 km/h | lekko wilgotne | 🟡 65 | niska |
+| sob 26.12 | Pochmurno 🔋chłód | 2...5°C | 0.0 mm (0%) | 22 km/h | lekko wilgotne | 🟢 80 | wysoka |
+| niedz 27.12 | Lekka mżawka 🔋chłód | 1...5°C | 0.3 mm (29%) | 35 km/h | lekko wilgotne | 🟠 52 | wysoka |
+| pon 28.12 | Gęsta mżawka 🔋chłód | 1...5°C | 3.9 mm (96%) | 43 km/h | lekko wilgotne | 🔴 22 | wysoka |
+| wt 29.12 | Lekka mżawka 🔋chłód 💨 | 4...5°C | 1.2 mm (57%) | 50 km/h | mokre, błoto miejscami | 🔴 38 | niska |
+| śr 30.12 | Lekka mżawka 🔋chłód | 4...6°C | 1.0 mm (25%) | 38 km/h | mokre, błoto miejscami | 🟠 50 | średnia |
+| czw 31.12 | Słaby deszcz 🔋chłód | 3...7°C | 2.6 mm (51%) | 34 km/h | mokre, błoto miejscami | 🟠 50 | niska |
+| pt 01.01 | Mżawka 🔋chłód 💨 | 1...5°C | 1.3 mm (46%) | 45 km/h | mokre, błoto miejscami | 🔴 23 | niska |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pt 25.12 | Silny śnieg 🧊 🔋chłód | -0...1°C | 15.3 mm (100%) | 28 km/h | błotniste | 🔴 0 | średnia |
-| sob 26.12 | Lekka mżawka 🧊 🔋chłód | -2...3°C | 0.0 mm (11%) | 18 km/h | błotniste | 🟠 40 | wysoka |
-| niedz 27.12 | Umiarkowany śnieg 🧊 🔋chłód | -2...2°C | 3.4 mm (57%) | 43 km/h | błotniste | 🔴 0 | niska |
-| pon 28.12 | Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -2...1°C | 5.6 mm (86%) | 55 km/h | śnieg | 🔴 0 | średnia |
-| wt 29.12 | Słaby śnieg 🔋chłód 💨 | 0...3°C | 1.2 mm (67%) | 50 km/h | mokre, błoto miejscami | 🔴 23 | niska |
-| śr 30.12 | Pochmurno 🔋chłód 💨 | 1...4°C | 0.3 mm (12%) | 66 km/h | mokre, błoto miejscami | 🔴 13 | niska |
-| czw 31.12 | Umiarkowany śnieg ❄️ 🧊 🔋chłód 💨 | -2...3°C | 7.0 mm (68%) | 49 km/h | śnieg | 🔴 0 | średnia |
+| sob 26.12 | Lekka mżawka 🧊 🔋chłód | -2...2°C | 0.0 mm (4%) | 20 km/h | błotniste | 🟠 40 | wysoka |
+| niedz 27.12 | Przelotny śnieg 🧊 🔋chłód 💨 | -1...2°C | 2.8 mm (86%) | 45 km/h | błotniste | 🔴 5 | niska |
+| pon 28.12 | Przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -1...2°C | 6.4 mm (99%) | 56 km/h | śnieg | 🔴 0 | średnia |
+| wt 29.12 | Silny przelotny śnieg 🧊 🔋chłód 💨 | -0...1°C | 1.5 mm (93%) | 47 km/h | mokre, błoto miejscami | 🔴 13 | średnia |
+| śr 30.12 | Pochmurno 🧊 🔋chłód 💨 | -0...3°C | 0.0 mm (14%) | 60 km/h | mokre, błoto miejscami | 🔴 8 | średnia |
+| czw 31.12 | Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -1...4°C | 13.6 mm (64%) | 60 km/h | śnieg | 🔴 0 | niska |
+| pt 01.01 | Pochmurno 🧊 🔋chłód | -3...2°C | 0.2 mm (58%) | 44 km/h | błotniste | 🔴 27 | niska |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pt 25.12 | Częściowe zachmurzenie | 8...13°C | 0.0 mm (2%) | 33 km/h | suche | 🟢 92 | średnia |
-| sob 26.12 | Mgła | 7...12°C | 0.0 mm (1%) | 14 km/h | suche | 🟢 92 | średnia |
-| niedz 27.12 | Lekka mżawka 💨 | 6...10°C | 0.8 mm (35%) | 46 km/h | suche | 🟡 67 | niska |
-| pon 28.12 | Pochmurno | 6...10°C | 0.0 mm (14%) | 23 km/h | suche | 🟢 92 | wysoka |
-| wt 29.12 | Pochmurno | 5...10°C | 0.0 mm (1%) | 21 km/h | suche | 🟢 92 | wysoka |
-| śr 30.12 | Słaby deszcz | 5...7°C | 4.4 mm (85%) | 18 km/h | lekko wilgotne | 🟠 45 | niska |
-| czw 31.12 | Mżawka | 5...9°C | 5.5 mm (89%) | 35 km/h | mokre, błoto miejscami | 🟠 42 | niska |
+| sob 26.12 | Mgła | 7...11°C | 0.0 mm (0%) | 15 km/h | suche | 🟢 92 | średnia |
+| niedz 27.12 | Pochmurno | 7...11°C | 0.0 mm (15%) | 35 km/h | suche | 🟢 84 | średnia |
+| pon 28.12 | Pochmurno | 6...11°C | 0.0 mm (4%) | 24 km/h | suche | 🟢 92 | wysoka |
+| wt 29.12 | Pochmurno | 7...11°C | 0.0 mm (0%) | 23 km/h | suche | 🟢 92 | wysoka |
+| śr 30.12 | Lekka mżawka | 6...9°C | 1.8 mm (85%) | 28 km/h | suche | 🟡 77 | niska |
+| czw 31.12 | Umiarkowany deszcz | 5...9°C | 17.5 mm (92%) | 27 km/h | błotniste | 🔴 17 | średnia |
+| pt 01.01 | Umiarkowany deszcz 🔋chłód | 3...7°C | 1.6 mm (28%) | 24 km/h | błotniste | 🟠 50 | niska |
 
 ## Nowości ze świata e-MTB
 
-- Niemiecka marka DEDICATED zaprezentowała model FASTER 2027 z 190 mm skoku zawieszenia, zaprojektowany jako gravity eMTB łączący enduro z opcją jazdy bez silnika.
-- SCOTT porzuca dotychczasowy design z ukrytym damperem w nowym modelu Voltage LE 2027, stawiając na pełną moc silnika Avinox M2S, baterię 800 Wh i łatwiejszy dostęp do serwisu.
-- Amerykańska marka Revel zaprezentowała ReRun V2 2027 – e-enduro z silnikiem Avinox, większą baterią i zupełnie nową konstrukcją zawieszenia.
-- Opublikowano poradnik dla rowerzystów przypominający o czterech kluczowych zasadach jazdy zimą, ułatwiających radzenie sobie z krótkim dniem, chłodem i błotem na szlakach.
+- Niemiecki producent DEDICATED zaprezentował model FASTER 2027 z 190 mm skoku zawieszenia i opcją rezygnacji z silnika, zaprojektowany jako gravity eMTB.
+- SCOTT przebudował model Voltage LE 2027 na pełnomocny e-bike z silnikiem Avinox M2S, baterią 800 Wh i łatwo dostępnym damperem.
+- Amerykańska marka Revel zaprezentowała ReRun V2 2027, rezygnując z lekkiego e-MTB na rzecz enduro e-bike'a z systemem Avinox i ceną od 8 999 euro.
+- Magazyn E-MOUNTAINBIKE opublikował podsumowanie Readers’ Choice Awards 2026, w którym marka Specialized wygrała w kategorii producentów, a AMFLOW prowadzi w planach zakupowych czytelników.
 
 ## Jak liczymy prognozę
 
