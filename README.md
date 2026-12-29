@@ -1,48 +1,44 @@
-# Briefing z 28.12.2026
+# Briefing z 29.12.2026
 
-## POGODA - Warszawa, 28.12.2026
+## POGODA - Warszawa, 29.12.2026
 
-- Gęsta mżawka
-- Temperatura: 2°C do 5°C (odczuwalna -2°C do 1°C)
-- Opady: 4.5 mm, prawdopodobieństwo do 100%
-- Wiatr: do 23 km/h, w porywach 44 km/h
+- Mżawka
+- Temperatura: 4°C do 6°C (odczuwalna -1°C do 1°C)
+- Opady: 1.5 mm, prawdopodobieństwo do 100%
+- Wiatr: do 26 km/h, w porywach 52 km/h
 - Indeks UV: 1
-- Wschód słońca: 07:45, zachód: 15:29
+- Wschód słońca: 07:45, zachód: 15:30
 
 ---
 
 ## Rynki światowe
-- Donald Trump zadeklarował, że nie podpisze ustawy nakładającej surowe limity na eksport chipów AI do Chin, twierdząc, że uszkodzi ona relacje USA z tym krajem.
-- Singapur stał się pierwszym krajem, który postawił zarzuty firmie Megaspeed w związku ze skandalem dotyczącym przemytu chipów Nvidia.
-- Brytyjski gigant tytoniowy Imperial Brands ma opuścić giełdę w Londynie w ramach przejęcia za 30 miliardów funtów.
-- Donald Trump ostro skrytykował Rezerwę Federalną, nazywając ją „najniebezpieczniejszym wrogiem” USA i wzywając do obniżenia stóp procentowych.
-- Sprzedaż detaliczna w Wielkiej Brytani w Boxing Day spadła o 11% rok do roku, co wskazuje na ostrożne nastroje konsumentów.
-- Prezes Nowojorskiego Fed, John Williams, ostrzegł, że napędzany przez sztuczną inteligencję wzrost gospodarczy i popyt prawdopodobnie będą wymagały wyższych stóp procentowych z powodu inflacji.
+- Donald Trump zadeklarował, że nie podpisze ustawy nakładającej surowe limity na eksport chipów AI, uznając, że zaszkodzi ona relacjom USA z Chinami, choć pozwoli jej wejść w życie bez swojego podpisu.
+- Singapur stał się pierwszym krajem stawiającym zarzuty firmie Megaspeed w skandalu dotyczącym przemytu chipów Nvidia.
+- Właściciel marki Davidoff, gigant tytoniowy Imperial Brands, ma opuścić brytyjską giełdę w ramach przejęcia za 30 mld funtów.
+- Donald Trump ostro skrytykował Rezerwę Federalną, nazywając ją „największym i najniebezpieczniejszym wrogiem” USA i wzywając do obniżenia stóp procentowych.
+- Prezes Nowojorskiego Fed, Williams, stwierdził, że napędzana sztuczną inteligencją inflacja prawdopodobnie będzie wymagać wyższych stóp procentowych.
 - Capital One przejmuje platformę Cars.com za około 993 miliony dolarów, poszerzając swój portfel motoryzacyjny.
 
 ## Świat
-- Obalona premier Bangladeszu Sheikh Hasina zapowiedziała, że podejmie kolejną próbę powrotu z wygnania, mimo ciążącego na niej wyroku śmierci.
-- Prezydent Ukrainy Wołodymyr Zełenski ogłosił sukces i operacyjne użycie krajowych rakiet balistycznych i manewrujących w atakach na cele w Rosji.
-- Ruch studentów w Serbii ogłosił zwycięstwo w wyborach prezydenckich, a ich kandydat Radomir Saičić zdobył 83,7% głosów.
-- Władze w Kamerunie zatrzymały organizatorów po tym, jak 21 osób zginęło w tłoku na koncercie artysty Tiakola na stadionie w Jaunde.
-- W Japonii stracono mężczyznę skazanego za masowe zabójstwo 19 osób w ośrodku opieki.
-- W Boliwii fala upałów powiązana z zjawiskiem El Niño doprowadziła do śmierci 13 osób, a temperatury osiągnęły 40°C.
-- Siły zbrojne USA przeprowadziły uderzenie militarne na instalacje wojskowe i stocznię na Kubie, czemu towarzyszyły napięcia geopolityczne.
+- Amerykańscy Demokraci naciskają na przyjęcie rezolucji w sprawie uprawnień wojennych po atakach administracji Trumpa na Kubę.
+- Prezydent Rosji Władimir Putin przyznał, że rosyjski pocisk manewrujący naruszył fińską przestrzeń powietrzną, zrzucając winę na błąd techniczny.
+- Ruch studentów w Serbii ogłosił zwycięstwo w wyborach prezydenckich, a kandydat Student List Radomir Saičić zdobył 83,7% głosów.
+- Władze w Kamerunie zatrzymały organizatorów po tym, jak 21 osób zginęło w panice i napieraniu tłumu na koncercie Tiakola w Yaoundé.
+- Japonia przeprowadziła egzekucję mężczyzny skazanego za zamordowanie 19 osób w ośrodku opieki, co było jedną z najkrwawszych masowych zbrodni w kraju.
 
 ## Polska - ogólne
-- Brak danych w źródłowych nagłówkach dla tej sekcji.
+*(Brak danych w dostarczonych materiałach)*
 
 ## Polska - biznes i rynki
-- Kuba zerwała stosunki dyplomatyczne z USA po porannym ataku wojskowym na wyspę, co wpływa na nastroje inwestycyjne i notowania walut.
-- Sąd Rejonowy w Warszawie uniewinnił Jacka Kapicę, byłego wiceministra finansów i szefa Służby Celnej, od zarzutów w sprawie tzw. afery hazardowej.
-- 1 stycznia wchodzi w życie obowiązek korzystania z Krajowego Systemu e-Faktur (KSeF) dla najmniejszych firm sprzedających poniżej 10 tys. zł miesięcznie.
-- Gaz-System zakończył kluczowy etap budowy morskiej części terminala FSRU w Zatoce Gdańskiej, wydobywając maszynę "Basię" po drążeniu mikrotunelu pod dnem Bałtyku.
-- Urząd Miasta Krakowa został odcięty od sieci po celowanym cyberataku, który nastąpił w dniach 23-24 grudnia, trwa akcja ratunkowa.
-- Spółka Creepy Jar podała, że wstępna sprzedaż gry StarRupture na platformie Steam przekroczyła 1 milion egzemplarzy o wartości ponad 16,7 mln USD.
-- Zadłużenie Skarbu Państwa na koniec listopada wzrosło do ok. 2,35 bln zł, z czego jedna piąta stanowi dług zagraniczny.
+- Rząd przedłużył pakiet „Ceny Paliwa Niżej” do końca stycznia 2027 r., utrzymując obniżony VAT i cenę maksymalną, ale akcyza powróci do poprzednich stawek.
+- Premier Donald Tusk zapowiedział wysłanie na Kreml dowodów potwierdzających, że dron, który spadł w Polsce 26 grudnia, był rosyjski.
+- Szczecińska Fabryka Wódek Starka po raz trzeci szuka nabywcy z ceną minimalną obniżoną do 70 mln zł.
+- Rada Ministrów przyjęła projekt nowelizacji zwiększający wpływy do Funduszu Kolejowego z ok. 2,4 mld zł do ok. 10 mld zł.
+- Zadłużenie Skarbu Państwa na koniec listopada wzrosło do ok. 2.351,4 mld zł (wzrost o 1,5% mdm).
+- Złoty kończy rok jako jedna z najsłabszych walut na rynkach wschodzących w otoczeniu mocnego dolara.
 
 ## Co obserwować dziś
-Reakcje rynków na amerykański atak na Kubę, dane makroekonomiczne oraz przygotowania firm do wdrażania KSeF od 1 stycznia.
+Warto obserwować sytuację na rynkach walutowych i reakcje inwestorów na dane makroekonomiczne oraz doniesienia geopolityczne.
 
 ---
 
@@ -52,44 +48,44 @@ Reakcje rynków na amerykański atak na Kubę, dane makroekonomiczne oraz przygo
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| 02.01-03.01 (za 5 dni) | 🟠 42 | 🔴 12 | 🟠 48 | **Limone sul Garda** |
-| 09.01-10.01 (za 12 dni) | 🔴 21 | 🔴 0 | 🟢 92 | **Limone sul Garda** |
+| 02.01-03.01 (za 4 dni) | 🟠 42 | 🔴 0 | 🟠 53 | **Limone sul Garda** |
+| 09.01-10.01 (za 11 dni) | 🟠 51 | 🔴 36 | 🟢 80 | **Limone sul Garda** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-W nadchodzący weekend (02.01-03.01) najlepiej wybrać się do Limone sul Garda, gdzie w niedzielę prognozowana jest ocena 65/100 przy temperaturach 2-7°C, choć szlaki będą mokre lub błotniste, a pewność prognozy jest niska. W Warszawie i Szczyrku warunki w ten weekend będą słabe (oceny od 0 do 55) z powodu mżawki, śniegu, silnych porywów wiatru do 89 km/h, niskich temperatur i ryzyka chłodu oraz błota. W kolejny weekend (09.01-10.01) zdecydowanie wygrywa Limone sul Garda z oceną aż 92/100 w oba dni, suchymi szlakami i temperaturami do 10°C, podczas gdy w Warszawie i Szczyrku panować będzie sroga zima ze śniegiem, mrozem do -8°C i ocenami bliskimi zeru. Główne ryzyka to silny wiatr, opady śniegu lub deszczu, błoto, dotkliwy chłód skracający zasięg baterii oraz bardzo krótki dzień z oknami pogodowymi ograniczonymi do godzin porannych i popołudniowych. Należy pamiętać, że większość prognoz ma niską lub średnią pewność i ma charakter orientacyjny.
+W nadchodzący weekend (02-03.01) najlepiej jechać do Limone sul Garda, gdzie ocena jazdy wynosi 42-64/100, podczas gdy w Warszawie (38-45/100) i Szczyrku (0/100) warunki będą bardzo słabe z powodu opadów i silnego wiatru. W kolejny weekend (09-10.01) zdecydowanie wygrywa Limone sul Garda z oceną 80/100 i suchymi szlakami, natomiast w Warszawie (47-55/100) i Szczyrku (33-38/100) wystąpi silny chłód i zamarznięte szlaki. Głównymi ryzykami w tym okresie są chłód obniżający zasięg baterii, silny wiatr, błoto lub oblodzenie szlaków oraz krótki dzień. Należy uczciwie zaznaczyć, że pewność prognoz na oba weekendy jest niska lub co najwyżej średnia.
 
 ## Szczegóły weekendów
 
-### Weekend 02.01-03.01 (za 5 dni)
+### Weekend 02.01-03.01 (za 4 dni)
 
 - **Warszawa**
-  - **Sobota 02.01** - 🟠 **55/100** (średnio) · Lekka mżawka 🔋chłód 💨 · 1...6°C · opad 0.4 mm (32%) · porywy 45 km/h · szlaki: lekko wilgotne · okno bez deszczu: 11:00-15:00 · zachód 15:34 · pewność: niska
-  - **Niedziela 03.01** - 🔴 **30/100** (słabo) · Pochmurno 🧊 🔋chłód 💨 · -0...4°C · opad 0.5 mm (34%) · porywy 45 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:35 · pewność: średnia
+  - **Sobota 02.01** - 🔴 **38/100** (słabo) · Przelotny śnieg 🔋chłód 💨 · 1...6°C · opad 2.5 mm (52%) · porywy 50 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:34 · pewność: niska
+  - **Niedziela 03.01** - 🟠 **45/100** (średnio) · Lekka mżawka 🔋chłód · 0...3°C · opad 0.2 mm (29%) · porywy 45 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:35 · pewność: niska
 
 - **Szczyrk**
-  - **Sobota 02.01** - 🔴 **0/100** (słabo) · Przelotny śnieg 🧊 🔋chłód 💨 · -2...2°C · opad 1.9 mm (44%) · porywy 89 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: brak suchego okna · zachód 15:54 · pewność: niska
-  - **Niedziela 03.01** - 🔴 **23/100** (słabo) · Pochmurno 🧊 🔋chłód 💨 · -4...1°C · opad 0.6 mm (46%) · porywy 48 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:55 · pewność: niska
+  - **Sobota 02.01** - 🔴 **0/100** (słabo) · Lekka mżawka 🧊 🔋chłód 💨 · -2...2°C · opad 1.8 mm (57%) · porywy 90 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: brak suchego okna · zachód 15:54 · pewność: wysoka
+  - **Niedziela 03.01** - 🔴 **0/100** (słabo) · Umiarkowany śnieg ❄️ 🧊 🔋chłód 💨 · -3...-1°C · opad 6.8 mm (60%) · porywy 46 km/h · szlaki: śnieg · okno bez deszczu: 08:00-11:00 · zachód 15:55 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 02.01** - 🔴 **30/100** (słabo) · Słabe przelotne opady · 2...8°C · opad 4.5 mm (63%) · porywy 23 km/h · szlaki: błotniste · okno bez deszczu: 08:00-16:00 · zachód 16:43 · pewność: niska
-  - **Niedziela 03.01** - 🟡 **65/100** (dobrze) · Słaby deszcz · 2...7°C · opad 0.1 mm (37%) · porywy 34 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-16:00 · zachód 16:44 · pewność: niska
+  - **Sobota 02.01** - 🟡 **64/100** (dobrze) · Pochmurno · 5...9°C · opad 0.3 mm (61%) · porywy 36 km/h · szlaki: błotniste · okno bez deszczu: 08:00-16:00 · zachód 16:43 · pewność: niska
+  - **Niedziela 03.01** - 🟠 **42/100** (średnio) · Mżawka 💨 · 4...8°C · opad 1.7 mm (61%) · porywy 54 km/h · szlaki: błotniste · okno bez deszczu: 08:00-11:00 · zachód 16:44 · pewność: niska
 
-### Weekend 09.01-10.01 (za 12 dni)
+### Weekend 09.01-10.01 (za 11 dni)
 
 - **Warszawa**
-  - **Sobota 09.01** - 🔴 **17/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód · -1...2°C · opad 1.2 mm (29%) · porywy 44 km/h · szlaki: błotniste · okno bez deszczu: 08:00-15:00 · zachód 15:43 · pewność: średnia
-  - **Niedziela 10.01** - 🔴 **25/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód · -0...2°C · opad 2.2 mm (26%) · porywy 44 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:45 · pewność: niska
+  - **Sobota 09.01** - 🟠 **55/100** (średnio) (orientacyjnie) · Pochmurno 🧊 🔋chłód · -2...1°C · opad 0.0 mm (26%) · porywy 24 km/h · szlaki: lekko wilgotne · okno bez deszczu: 08:00-15:00 · zachód 15:43 · pewność: niska
+  - **Niedziela 10.01** - 🟠 **47/100** (średnio) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód · -2...1°C · opad 0.0 mm (31%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-15:00 · zachód 15:45 · pewność: niska
 
 - **Szczyrk**
-  - **Sobota 09.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -8...-3°C · opad 1.9 mm (40%) · porywy 46 km/h · szlaki: śnieg · okno bez deszczu: 08:00-16:00 · zachód 16:02 · pewność: średnia
-  - **Niedziela 10.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -6...0°C · opad 4.6 mm (34%) · porywy 53 km/h · szlaki: śnieg · okno bez deszczu: 08:00-16:00 · zachód 16:04 · pewność: niska
+  - **Sobota 09.01** - 🔴 **33/100** (słabo) (orientacyjnie) · Słaby śnieg 🧊 🔋chłód · -12...-3°C · opad 0.8 mm (44%) · porywy 20 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-16:00 · zachód 16:02 · pewność: niska
+  - **Niedziela 10.01** - 🔴 **38/100** (słabo) (orientacyjnie) · Mgła 🧊 🔋chłód · -12...-1°C · opad 0.0 mm (36%) · porywy 22 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-16:00 · zachód 16:04 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 09.01** - 🟢 **92/100** (świetnie) (orientacyjnie) · Mgła · 2...8°C · opad 0.0 mm (4%) · porywy 28 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:51 · pewność: średnia
-  - **Niedziela 10.01** - 🟢 **92/100** (świetnie) (orientacyjnie) · Mgła · 2...10°C · opad 0.0 mm (11%) · porywy 27 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:52 · pewność: średnia
+  - **Sobota 09.01** - 🟢 **80/100** (świetnie) (orientacyjnie) · Lekka mżawka 🔋chłód · 3...6°C · opad 0.0 mm (4%) · porywy 16 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:51 · pewność: średnia
+  - **Niedziela 10.01** - 🟢 **80/100** (świetnie) (orientacyjnie) · Lekka mżawka · 2...7°C · opad 0.0 mm (7%) · porywy 29 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:52 · pewność: średnia
 
 ## Najbliższe 7 dni
 
@@ -98,46 +94,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pon 28.12 | Gęsta mżawka 🔋chłód | 1...5°C | 4.0 mm (100%) | 43 km/h | lekko wilgotne | 🔴 37 | niska |
-| wt 29.12 | Gęsta mżawka 🔋chłód 💨 | 4...6°C | 3.3 mm (69%) | 50 km/h | mokre, błoto miejscami | 🔴 18 | wysoka |
-| śr 30.12 | Lekka mżawka 🔋chłód | 4...6°C | 2.3 mm (60%) | 43 km/h | mokre, błoto miejscami | 🟠 50 | niska |
-| czw 31.12 | Lekka mżawka 🔋chłód | 4...7°C | 2.2 mm (55%) | 34 km/h | mokre, błoto miejscami | 🟠 50 | średnia |
-| pt 01.01 | Lekka mżawka 🔋chłód | 1...6°C | 1.0 mm (58%) | 34 km/h | mokre, błoto miejscami | 🟠 50 | średnia |
-| sob 02.01 | Lekka mżawka 🔋chłód 💨 | 1...6°C | 0.4 mm (32%) | 45 km/h | lekko wilgotne | 🟠 55 | niska |
-| niedz 03.01 | Pochmurno 🧊 🔋chłód 💨 | -0...4°C | 0.5 mm (34%) | 45 km/h | lekko wilgotne | 🔴 30 | średnia |
+| wt 29.12 | Lekka mżawka 🔋chłód 💨 | 4...6°C | 2.3 mm (76%) | 49 km/h | lekko wilgotne | 🟠 45 | niska |
+| śr 30.12 | Lekka mżawka 🔋chłód | 4...7°C | 0.9 mm (61%) | 41 km/h | mokre, błoto miejscami | 🟡 60 | średnia |
+| czw 31.12 | Lekka mżawka | 5...7°C | 3.1 mm (69%) | 33 km/h | mokre, błoto miejscami | 🔴 30 | niska |
+| pt 01.01 | Lekka mżawka 🔋chłód | 0...5°C | 2.9 mm (70%) | 33 km/h | mokre, błoto miejscami | 🟠 50 | niska |
+| sob 02.01 | Przelotny śnieg 🔋chłód 💨 | 1...6°C | 2.5 mm (52%) | 50 km/h | mokre, błoto miejscami | 🔴 38 | niska |
+| niedz 03.01 | Lekka mżawka 🔋chłód | 0...3°C | 0.2 mm (29%) | 45 km/h | mokre, błoto miejscami | 🟠 45 | niska |
+| pon 04.01 | Pochmurno 🧊 🔋chłód | -0...1°C | 0.2 mm (32%) | 20 km/h | lekko wilgotne | 🟠 50 | średnia |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pon 28.12 | Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -1...2°C | 9.0 mm (100%) | 51 km/h | śnieg | 🔴 0 | średnia |
-| wt 29.12 | Lekka mżawka 🔋chłód 💨 | 0...2°C | 1.5 mm (88%) | 50 km/h | błotniste | 🔴 15 | średnia |
-| śr 30.12 | Lekka mżawka 🔋chłód 💨 | 0...3°C | 0.3 mm (7%) | 52 km/h | mokre, błoto miejscami | 🔴 33 | średnia |
-| czw 31.12 | Umiarkowany śnieg 🔋chłód 💨 | 0...4°C | 7.1 mm (78%) | 68 km/h | mokre, błoto miejscami | 🔴 0 | niska |
-| pt 01.01 | Lekka mżawka 🧊 🔋chłód 💨 | -1...2°C | 1.4 mm (58%) | 64 km/h | mokre, błoto miejscami | 🔴 0 | niska |
-| sob 02.01 | Przelotny śnieg 🧊 🔋chłód 💨 | -2...2°C | 1.9 mm (44%) | 89 km/h | mokre, błoto miejscami | 🔴 0 | niska |
-| niedz 03.01 | Pochmurno 🧊 🔋chłód 💨 | -4...1°C | 0.6 mm (46%) | 48 km/h | mokre, błoto miejscami | 🔴 23 | niska |
+| wt 29.12 | Lekka mżawka 🔋chłód 💨 | -0...2°C | 1.7 mm (92%) | 49 km/h | błotniste | 🔴 15 | średnia |
+| śr 30.12 | Pochmurno 🔋chłód 💨 | 0...3°C | 0.1 mm (10%) | 53 km/h | mokre, błoto miejscami | 🔴 38 | wysoka |
+| czw 31.12 | Umiarkowany śnieg ❄️ 🔋chłód 💨 | 0...5°C | 9.0 mm (94%) | 69 km/h | śnieg | 🔴 0 | niska |
+| pt 01.01 | Umiarkowany śnieg 🧊 🔋chłód 💨 | -2...1°C | 2.1 mm (72%) | 87 km/h | błotniste | 🔴 0 | niska |
+| sob 02.01 | Lekka mżawka 🧊 🔋chłód 💨 | -2...2°C | 1.8 mm (57%) | 90 km/h | mokre, błoto miejscami | 🔴 0 | wysoka |
+| niedz 03.01 | Umiarkowany śnieg ❄️ 🧊 🔋chłód 💨 | -3...-1°C | 6.8 mm (60%) | 46 km/h | śnieg | 🔴 0 | niska |
+| pon 04.01 | Umiarkowany śnieg ❄️ 🧊 🔋chłód | -4...-3°C | 14.1 mm (66%) | 37 km/h | śnieg | 🔴 0 | średnia |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| pon 28.12 | Pochmurno | 6...12°C | 0.0 mm (10%) | 21 km/h | suche | 🟢 100 | średnia |
-| wt 29.12 | Pochmurno | 6...10°C | 0.0 mm (0%) | 19 km/h | suche | 🟢 92 | średnia |
-| śr 30.12 | Lekka mżawka | 6...10°C | 0.4 mm (68%) | 32 km/h | suche | 🟡 79 | średnia |
-| czw 31.12 | Słaby deszcz 💨 | 7...10°C | 12.2 mm (99%) | 48 km/h | mokre, błoto miejscami | 🔴 5 | niska |
-| pt 01.01 | Słabe przelotne opady | 5...10°C | 1.4 mm (44%) | 33 km/h | błotniste | 🟠 54 | niska |
-| sob 02.01 | Słabe przelotne opady | 2...8°C | 4.5 mm (63%) | 23 km/h | błotniste | 🔴 30 | niska |
-| niedz 03.01 | Słaby deszcz | 2...7°C | 0.1 mm (37%) | 34 km/h | mokre, błoto miejscami | 🟡 65 | niska |
+| wt 29.12 | Pochmurno | 6...11°C | 0.0 mm (0%) | 21 km/h | suche | 🟢 92 | średnia |
+| śr 30.12 | Mżawka | 6...9°C | 1.2 mm (84%) | 18 km/h | suche | 🟡 77 | niska |
+| czw 31.12 | Przelotne opady | 7...10°C | 27.1 mm (100%) | 41 km/h | błotniste | 🔴 9 | średnia |
+| pt 01.01 | Słaby deszcz | 5...9°C | 2.0 mm (47%) | 37 km/h | błotniste | 🟠 54 | niska |
+| sob 02.01 | Pochmurno | 5...9°C | 0.3 mm (61%) | 36 km/h | błotniste | 🟡 64 | niska |
+| niedz 03.01 | Mżawka 💨 | 4...8°C | 1.7 mm (61%) | 54 km/h | błotniste | 🟠 42 | niska |
+| pon 04.01 | Pochmurno | 1...7°C | 0.0 mm (24%) | 35 km/h | lekko wilgotne | 🟡 72 | niska |
 
 ## Nowości ze świata e-MTB
 
-- Niemiecka marka DEDICATED zaprezentowała model FASTER 2027 z 190 mm skoku, łączący charakterystykę roweru enduro z opcją jazdy bez silnika.
-- SCOTT przebudował model Voltage LE na rok 2027, rezygnując z ukrytego dampera na rzecz pełnej mocy z silnikiem Avinox M2S i baterią 800 Wh.
-- Amerykańska marka Revel zaprezentowała ReRun V2 2027 – nowe enduro z silnikiem Avinox, oferujące większą baterię i nowy układ zawieszenia.
-- Artykuł poświęcony jeździe zimą przypomina o czterech kluczowych poradach, które pozwalają utrzymać rower e-MTB w ruchu podczas krótkich, zimnych i błotnistych dni.
+- Niemiecki butikowy producent DEDICATED zaprezentował model FASTER 2027 – grawitacyjny eMTB o skoku 190 mm, dający opcję jazdy bez silnika.
+- Marka SCOTT zmieniła podejście w nowym modelu Voltage LE 2027, rezygnując z ukrytego dampera na rzecz mocniejszego silnika Avinox M2S i baterii 800 Wh.
+- Amerykańska marka Revel zaprezentowała model ReRun V2 2027 napędzany systemem Avinox, przechodząc z segmentu light eMTB na mocny rower enduro.
+- Wyniki plebiscytu Readers’ Choice Awards 2026 pokazują, że marka Specialized wygrała w kategorii producentów, AMFLOW prowadzi w planach zakupowych, a preferencje dotyczące silników różnią się w zależności od regionu.
 
 ## Jak liczymy prognozę
 
