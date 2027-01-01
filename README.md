@@ -1,53 +1,54 @@
-# Briefing z 31.12.2026
+# Briefing z 01.01.2027
 
-## POGODA - Warszawa, 31.12.2026
+## POGODA - Warszawa, 01.01.2027
 
-- Słaby deszcz
-- Temperatura: 4°C do 7°C (odczuwalna -0°C do 4°C)
-- Opady: 9.8 mm, prawdopodobieństwo do 100%
-- Wiatr: do 18 km/h, w porywach 37 km/h
-- Indeks UV: 0
-- Wschód słońca: 07:45, zachód: 15:32
+- Gęsta mżawka
+- Temperatura: 1°C do 6°C (odczuwalna -3°C do 4°C)
+- Opady: 3.3 mm, prawdopodobieństwo do 100%
+- Wiatr: do 19 km/h, w porywach 39 km/h
+- Indeks UV: 1
+- Wschód słońca: 07:45, zachód: 15:33
 
 ---
 
 ## Rynki światowe
-- Donald Trump podpisał przepisy zakazujące wjazdu chińskich samochodów na rynek USA, motywując decyzję względami bezpieczeństwa narodowego oraz ochroną miejsc pracy.
-- Z opublikowanego protokołu grudniowego posiedzenia Rezerwy Federalnej wynika, że bankierzy centralni dopuszczają dalsze, a nawet większe podwyżki stóp proc.; Trump nazwał Fed „najbardziej niebezpiecznym wrogiem” kraju.
-- Inwestorzy na rynkach predykcyjnych pozostają podzieleni co do skali zacieśniania polityki przez Fed w 2027 r., dając równe szanse ruchom o 25, 50 lub 75 punktów bazowych.
-- Australijska sieć supermarketów Woolworths oszacowała bezpośrednie koszty niedawnego cyberataku i wyłączenia systemów na 647 mln dolarów.
-- Google poinformowało o kradzieży zaawansowanego kodu AI podczas świątecznego ataku hakerskiego, wpisującego się w serię uderzeń w firmy technologiczne.
-- Capital One ogłosił plan przejęcia platformy Cars.com za około 993 mln dolarów w celu poszerzenia portfolio usług finansowania motoryzacji.
-- Indeks spółek wartościowych Russell 1000 Value kończy rok z najwyższą przewagą nad indeksem spółek wzrostowych od 2000 r., w warunkach ostrożniejszych wydatków konsumenckich.
+- Donald Trump podpisał ustawę zakazującą sprzedaży chińskich samochodów na rynku w USA ze względów bezpieczeństwa narodowego i ochrony miejsc pracy.
+- Fed opublikował protokół z posiedzenia z 8-9 grudnia, z którego wynika, że urzędnicy rozważają kolejne podwyżki stóp procentowych, a niektórzy są otwarto nastawieni na ostrzejsze ruchy.
+- Donald Trump nazwał Rezerwę Federalną „najgroźniejszym wrogiem” USA, apelując jednocześnie o obniżenie stóp procentowych.
+- Brytyjskie rachunki za energię wzrosną o 26% po skoku limitu cenowego gazu i prądu wraz z nadejściem chłodniejszych dni.
+- Australijski gigant supermarketów Woolworths poinformował, że cyberatak kosztował firmę 647 mln dolarów po tym, jak hakerzy uzyskali dostęp do jej systemów.
+- Akcje Nvidias zanotowały najgorszy rok od 2022 r., choć analitycy liczą na silne odbicie w 2027 roku.
+- Rynki instrumentów predykcyjnych odnotowały dynamiczny rozwój w 2026 r., napędzany m.in. przez zakłady bukmacherskie i wydarzenia sportowe.
 
 ## Świat
-- Potężna lawina zasypała odciętą od świata wieś w kaszmirskiej dolinie Gurez; doniesienia mówią o śmierci od 31 do nawet 65 osób oraz wielu zaginionych.
-- Iran ogłosił stan pełnej gotowości bojowej po informacjach, że Donald Trump rozważa uderzenia militarne; rynkowe ceny ropy naftowej skoczyły o ponad 6%.
-- Rosja i Ukraina przeprowadziły wymianę setek jeńców w ramach noworocznego rozejmu, który obowiązuje do wieczora 1 stycznia.
-- W Turcji doszło do katastrofy autokaru wiozącego turystów do Gruzji – pojazd stoczył się w 50-metrową przepaść, w wyniku czego zginęły 23 osoby, a 25 odniosło obrażenia.
-- Operator stacji Al Jazeera zginął w ataku drona na hotel w sudańskim mieście Al-Kadarif w trakcie serii uderzeń z powietrza.
-- Władze w Ankarze zadeklarowały oczekiwanie na zniesienie amerykańskich sankcji i powrót do programu myśliwców F-35 po tym, jak rosyjskie systemy rakietowe S-400 opuściły Turcję.
-- Węgierski premier potępił zastrzelenie 9-letniej romskiej dziewczynki przez sprawcę, który wcześniej publikował w internecie rasistowskie groźby.
+- Prezydent USA Donald Trump podniósł cła na kanadyjskie samochody w ramach eskalacji wojny handlowej, co może sparaliżować drugi co do wielkości sektor motoryzacyjny na świecie.
+- W 48-godzinną rozejm weszła Rosja i Ukraina, dokonując wymiany jeńców, mimo wzajemnych oskarżeń o naruszenia i ofiar śmiertelnych pierwszego dnia.
+- Setki tysięcy osób wzięły udział w marszu w Stambule w Nowy Rok, solidarizując się z mieszkańcami Strefy Gazy po kolejnych izraelskich atakach, w których zginęli palestyńscy cywili i krewni dziennikarza Al Jazeery.
+- Potężna burza i tornado uderzyły w Los Angeles oraz południową Kalifornię, zakłócając noworoczne uroczystości i powodując ryzyko podtopień.
+- Raúl Castro oświadczył, że Kuba „pokona przeszkody”, podczas gdy Donald Trump stwierdził, że rodzina Castro może opuścić kraj, a „wszystkie opcje pozostają na stole”.
+- Papież Leon w noworocznym przemówieniu w Bazylice św. Piotra ostrzegł przed „kuchtem władzy”.
+- Mieszkańcy indyjskiej części Kashmiru opłakują ofiary lawiny, której doniesienia przez kilka dni nie docierały do świata z powodu odciętych sieci komórkowych i zablokowanych dróg.
 
 ## Polska - ogólne
-- Rzecznik KNF ostrzegł przed nasilającymi się cyberatakami wspieranymi przez AI i zalecił zaopatrzenie się w gotówkę z uwagi na możliwe przerwy w działaniu bankowości elektronicznej.
-- Szef BBN Bartosz Grodecki zażądał udostępnienia zapisu dyskusji rządu o stałych bazach USA w Polsce, jednak KPRM odmówiła przekazania protokołu z posiedzenia z 22 grudnia.
-- Ministerstwo Energii przedstawiło maksymalne stawki cen paliw na przełomie roku: Pb95 do 5,96 zł/l, Pb98 do 6,59 zł/l, a olej napędowy do 6,85 zł/l.
-- 46-letni mężczyzna przyznał się do zabójstwa kobiety i kradzieży 3 tys. zł na zapleczu sklepu w Zamościu; śledczy wnioskują o tymczasowy areszt.
-- Władze Zakopanego podnoszą od 1 stycznia 2027 r. opłatę miejscową z 2 zł do 5 zł za dobę, prognozując z tego tytułu 10 mln zł wpływów rocznie.
-- Tragiczny wypadek w Piekielniku na Podhalu: 20-letni kierowca zginął na miejscu po wypadnięciu z drogi i dachowaniu na zaparkowanym samochodzie.
+- W pożarze wywołanym wybuchem butli z gazem w bloku w Wielkopolsce poszkodowanych zostało pięć osób, w tym ratownik; 12 zastępów straży dogaszało ogień.
+- Tragiczna noc na drogach: w Wielkopolsce w uderzeniu auta w drzewo zginął 17-letni kierowca, a w powiecie otwockim w dachowaniu BMW zginęła 17-letnia pasażerka.
+- Służby podsumowały sylwestra: odnotowano blisko 18 tysięcy interwencji policji i niemal półtora tysiąca akcji straży pożarnej, w tym tragiczne pożary m.in. w Katowicach, gdzie zginęły dwie osoby.
+- Polsat wygrał sylwestrową rywalizację stacji telewizyjnych – Sylwestrową Moc Przebojów oglądało średnio ponad 2,63 mln widzów, a na przełomie roku ponad 3,57 mln.
+- Od 1 stycznia na mapie Polski pojawiła się nowa gmina Pokrówka (poprzednio Chełm, zmieniona dla uniknięcia niejasności z sąsiednim miastem), licząca 15 tys. mieszkańców.
+- Zmarł Marcin "Różal" Różalski, były mistrz KSW w wadze ciężkiej i znany zawodnik sportów walki; prokuratura bada okoliczności śmierci 48-latka.
+- Prezydent Karol Nawrocki zajął pierwsze miejsce w sondażu United Surveys by IBRiS dla Wirtualnej Polski na człowieka roku 2026, wyprzedzając Igę Świątek i Jerzego Owsiaka.
 
 ## Polska - biznes i rynki
-- W grudniu inflacja utrzymała się powyżej poziomu 3%, co oznacza, że wskaźnik wzrostu cen już szósty rok z rzędu przewyższa cel NBP wynoszący 2,5%.
-- Prezydent powołał dr. Jarosława Kujawskiego w skład Rady Polityki Pieniężnej; kadencja nowego członka RPP rozpocznie się 2 stycznia 2027 r.
-- Ministerstwo Finansów szacuje grudniową poduszkę płynnościową budżetu na ok. 235 mld zł i zapowiada na I kwartał przetargi obligacji o łącznej podaży 70–95 mld zł.
-- Spółki z Grupy Agora złożyły pozew przeciwko koncernowi Meta na kwotę 181,26 mln zł z tytułu zarzutów o nieuczciwą konkurencję.
-- Grupa Azoty prolongowała długoterminowe kontrakty na odbiór gazu z Orlenem do końca 2030 r., a łączna wartość umów szacowana jest na 25 mld zł netto.
-- Po 30 latach działalności szwedzka firma Garo zamyka swój zakład produkcyjny w Szczecinie i przenosi wytwarzanie do Skandynawii.
-- Komisja Europejska przelała Polsce 12,7 mld euro (blisko 60 mld zł) w ramach ostatniej, rekordowej płatności z Krajowego Planu Odbudowy.
+- Od 1 stycznia weszła w życie ustawa wprowadzająca Osobiste Konta Inwestycyjne (OKI), zwalniające zyski z tzw. podatku Belki.
+- Minimalne wynagrodzenie za pracę wzrosło od 1 stycznia do 4950 zł brutto, a minimalna stawka godzinowa do 32,30 zł.
+- Komisja Europejska wypłaciła Polsce 12,7 mld euro (blisko 60 mld zł) w ramach ostatniej, rekordowej płatności z Krajowego Planu Odbudowy.
+- Ministerstwo Finansów przedstawi plany na I kwartał 2027 r., w tym emisję obligacji wartą 70–95 mld zł; poduszka finansowa na kontach budżetowych wyniesie ok. 235 mld zł.
+- Spółki zależne Agory (Gazeta.pl, Wyborcza, Eurozet, GRA) pozwały Meta Platforms Ireland oraz Facebook Poland o nieuczciwą konkurencję, żądając 181,26 mln zł.
+- PKP Cargo podpisało z PGE Energetyka Kolejowa dwuletnią umowę na dostawę energii elektrycznej o wartości szacowanej na 1,063 mld zł netto.
+- Prezydent Karol Nawrocki powołał dr. Jarosława Kujawskiego na nowego członka Rady Polityki Pieniężnej z dniem 2 stycznia 2027 r.
 
 ## Co obserwować dziś
-Należy śledzić trwałość noworocznego rozejmu na linii Kijów–Moskwa oraz rynkowe reakcje na eskalację napięcia wokół Iranu i jastrzębi protokół Rezerwy Federalnej.
+Dziś warto obserwować publikacje globalnych indeksów PMI oraz wstępne odczyty inflacji z państw europejskich.
 
 ---
 
@@ -57,44 +58,44 @@ Należy śledzić trwałość noworocznego rozejmu na linii Kijów–Moskwa oraz
 
 | Weekend | Warszawa | Szczyrk | Limone sul Garda | Najlepszy wybór |
 |---|---|---|---|---|
-| 02.01-03.01 (za 2 dni) | 🟠 44 | 🔴 0 | 🟠 43 | brak dobrego wyboru |
-| 09.01-10.01 (za 9 dni) | 🔴 12 | 🔴 0 | 🟢 84 | **Limone sul Garda** |
+| 02.01-03.01 (jutro) | 🟠 44 | 🔴 16 | 🟡 64 | **Limone sul Garda** |
+| 09.01-10.01 (za 8 dni) | 🔴 0 | 🔴 0 | 🟢 84 | **Limone sul Garda** |
 
 _Ocena jazdy 0-100: 🟢 80+ świetnie, 🟡 60-79 dobrze, 🟠 40-59 średnio, 🔴 poniżej 40 słabo._
 
 ## Werdykt
 
-W najbliższy weekend (02.01–03.01) warunki do jazdy będą bardzo trudne: Warszawa wypada symbolicznie najlepiej ze średnią oceną 44/100 (z bezpieczniejszym oknem w pochmurną niedzielę 08:00–15:00), nieznacznie wyprzedzając deszczowe i błotniste Limone sul Garda (średnia 43/100). Z kolei Szczyrk należy w ten weekend całkowicie skreślić (ocena 0/100) ze względu na ujemne temperatury, opady śniegu oraz potężne porywy wiatru w sobotę sięgające 95 km/h. Na kolejny weekend (09.01–10.01) jedynym sensownym wyborem staje się Limone sul Garda z bardzo wysoką oceną 84/100, suchymi szlakami i temperaturami do 9°C, podczas gdy w Warszawie (średnia 12/100) i Szczyrku (0/100) dominować będzie zimowa aura z lodem i śniegiem. Głównymi zagrożeniami na trasach pozostają chłód znacząco skracający zasięg baterii, wiatr, oblodzenie oraz błoto. Należy jednak pamiętać, że prognozy dla Gardy na najbliższy weekend oraz dla Szczyrku cechują się niską pewnością, a dane na kolejny weekend (za 9 dni) mają charakter wyłącznie orientacyjny.
+W najbliższy weekend (02-03.01) najlepiej wybrać się do Limone sul Garda, gdzie ocena jazdy wynosi 64/100 przy lekkiej mżawce, temperaturze 3-8°C i błotnistych lub mokrych szlakach (pewność niska). W Warszawie i Szczyrku warunki są słabe (oceny 0-50/100), z ryzykiem chłodu, wiatru, śniegu, lodu i błota. W kolejny weekend (09-10.01) Limone sul Garda osiąga świetną formę z oceną 84/100, suchymi szlakami i stabilną pogodą, podczas gdy w Warszawie i Szczyrku prognozy wskazują na oceny 0/100 z uwagi na przelotny śnieg i mróz. Należy uważać na ryzyko burz, wiatru, błota, chłodu, krótszego zasięgu baterii oraz krótkiego dnia. Warto pamiętać, że pewność prognoz dla niektórych terminów jest niska lub orientacyjna.
 
 ## Szczegóły weekendów
 
-### Weekend 02.01-03.01 (za 2 dni)
+### Weekend 02.01-03.01 (jutro)
 
 - **Warszawa**
-  - **Sobota 02.01** - 🔴 **38/100** (słabo) · Lekka mżawka 🔋chłód 💨 · 1...6°C · opad 1.5 mm (69%) · porywy 53 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-11:00 · zachód 15:34 · pewność: średnia
-  - **Niedziela 03.01** - 🟠 **50/100** (średnio) · Pochmurno 🔋chłód · 0...3°C · opad 0.0 mm (10%) · porywy 37 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:35 · pewność: wysoka
+  - **Sobota 02.01** - 🔴 **38/100** (słabo) · Lekka mżawka 🔋chłód 💨 · 1...7°C · opad 1.4 mm (86%) · porywy 56 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 09:00-11:00 · zachód 15:34 · pewność: średnia
+  - **Niedziela 03.01** - 🟠 **50/100** (średnio) · Pochmurno 🔋chłód · 0...3°C · opad 0.0 mm (2%) · porywy 40 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-15:00 · zachód 15:35 · pewność: wysoka
 
 - **Szczyrk**
-  - **Sobota 02.01** - 🔴 **0/100** (słabo) · Słaby śnieg 🧊 🔋chłód 💨 · -2...2°C · opad 2.4 mm (74%) · porywy 95 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: brak suchego okna · zachód 15:54 · pewność: wysoka
-  - **Niedziela 03.01** - 🔴 **0/100** (słabo) · Umiarkowany śnieg ❄️ 🧊 🔋chłód · -3...-2°C · opad 3.7 mm (60%) · porywy 27 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:55 · pewność: niska
+  - **Sobota 02.01** - 🔴 **0/100** (słabo) · Umiarkowany śnieg 🧊 🔋chłód 💨 · -2...2°C · opad 2.6 mm (94%) · porywy 98 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: brak suchego okna · zachód 15:54 · pewność: średnia
+  - **Niedziela 03.01** - 🔴 **33/100** (słabo) · Pochmurno 🧊 🔋chłód · -4...-2°C · opad 0.7 mm (30%) · porywy 26 km/h · szlaki: zamarznięte/śliskie · okno bez deszczu: 08:00-15:00 · zachód 15:55 · pewność: średnia
 
 - **Limone sul Garda**
-  - **Sobota 02.01** - 🔴 **34/100** (słabo) · Słaby deszcz · 5...10°C · opad 3.6 mm (75%) · porywy 42 km/h · szlaki: błotniste · okno bez deszczu: 08:00-14:00 · zachód 16:43 · pewność: niska
-  - **Niedziela 03.01** - 🟠 **52/100** (średnio) · Lekka mżawka · 4...7°C · opad 0.9 mm (52%) · porywy 42 km/h · szlaki: błotniste · okno bez deszczu: 08:00-16:00 · zachód 16:44 · pewność: niska
+  - **Sobota 02.01** - 🟡 **64/100** (dobrze) · Lekka mżawka · 5...8°C · opad 0.6 mm (73%) · porywy 33 km/h · szlaki: błotniste · okno bez deszczu: 08:00-16:00 · zachód 16:43 · pewność: niska
+  - **Niedziela 03.01** - 🟡 **65/100** (dobrze) · Lekka mżawka · 3...8°C · opad 0.0 mm (36%) · porywy 36 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 08:00-16:00 · zachód 16:44 · pewność: niska
 
-### Weekend 09.01-10.01 (za 9 dni)
+### Weekend 09.01-10.01 (za 8 dni)
 
 - **Warszawa**
-  - **Sobota 09.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -0...3°C · opad 4.0 mm (31%) · porywy 48 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:43 · pewność: średnia
-  - **Niedziela 10.01** - 🔴 **23/100** (słabo) (orientacyjnie) · Przelotny śnieg 🧊 🔋chłód 💨 · -3...2°C · opad 0.6 mm (31%) · porywy 51 km/h · szlaki: mokre, błoto miejscami · okno bez deszczu: 10:00-15:00 · zachód 15:45 · pewność: średnia
+  - **Sobota 09.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -0...1°C · opad 2.5 mm (40%) · porywy 46 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:43 · pewność: niska
+  - **Niedziela 10.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód · -1...1°C · opad 2.7 mm (32%) · porywy 40 km/h · szlaki: śnieg · okno bez deszczu: 08:00-15:00 · zachód 15:45 · pewność: średnia
 
 - **Szczyrk**
-  - **Sobota 09.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -5...-1°C · opad 12.8 mm (49%) · porywy 67 km/h · szlaki: śnieg · okno bez deszczu: brak suchego okna · zachód 16:02 · pewność: niska
-  - **Niedziela 10.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -4...-2°C · opad 6.2 mm (49%) · porywy 54 km/h · szlaki: śnieg · okno bez deszczu: 08:00-16:00 · zachód 16:04 · pewność: niska
+  - **Sobota 09.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -4...-2°C · opad 5.6 mm (66%) · porywy 54 km/h · szlaki: śnieg · okno bez deszczu: 08:00-14:00 · zachód 16:02 · pewność: niska
+  - **Niedziela 10.01** - 🔴 **0/100** (słabo) (orientacyjnie) · Przelotny śnieg ❄️ 🧊 🔋chłód 💨 · -4...-3°C · opad 6.3 mm (54%) · porywy 73 km/h · szlaki: śnieg · okno bez deszczu: brak suchego okna · zachód 16:04 · pewność: niska
 
 - **Limone sul Garda**
-  - **Sobota 09.01** - 🟢 **84/100** (świetnie) (orientacyjnie) · Częściowe zachmurzenie · 5...9°C · opad 0.0 mm (3%) · porywy 37 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:51 · pewność: średnia
-  - **Niedziela 10.01** - 🟢 **84/100** (świetnie) (orientacyjnie) · Pochmurno · 4...8°C · opad 0.0 mm (4%) · porywy 30 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:52 · pewność: średnia
+  - **Sobota 09.01** - 🟢 **84/100** (świetnie) (orientacyjnie) · Lekka mżawka · 3...9°C · opad 0.0 mm (4%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:51 · pewność: średnia
+  - **Niedziela 10.01** - 🟢 **84/100** (świetnie) (orientacyjnie) · Mgła · 1...9°C · opad 0.0 mm (4%) · porywy 33 km/h · szlaki: suche · okno bez deszczu: 08:00-16:00 · zachód 16:52 · pewność: średnia
 
 ## Najbliższe 7 dni
 
@@ -103,46 +104,46 @@ _np. Kampinos, Las Kabacki_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| czw 31.12 | Słaby deszcz 🔋chłód | 5...7°C | 4.7 mm (96%) | 35 km/h | mokre, błoto miejscami | 🔴 30 | niska |
-| pt 01.01 | Mżawka 🔋chłód | 1...6°C | 2.0 mm (100%) | 34 km/h | mokre, błoto miejscami | 🟠 50 | średnia |
-| sob 02.01 | Lekka mżawka 🔋chłód 💨 | 1...6°C | 1.5 mm (69%) | 53 km/h | mokre, błoto miejscami | 🔴 38 | średnia |
-| niedz 03.01 | Pochmurno 🔋chłód | 0...3°C | 0.0 mm (10%) | 37 km/h | mokre, błoto miejscami | 🟠 50 | wysoka |
-| pon 04.01 | Przelotny śnieg ❄️ 🔋chłód 💨 | 0...1°C | 8.6 mm (55%) | 46 km/h | śnieg | 🔴 0 | średnia |
-| wt 05.01 | Silny przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -0...1°C | 14.1 mm (60%) | 46 km/h | śnieg | 🔴 0 | średnia |
-| śr 06.01 | Słaby śnieg 🧊 🔋chłód | -2...1°C | 0.6 mm (38%) | 40 km/h | błotniste | 🔴 27 | średnia |
+| pt 01.01 | Słaby deszcz 🔋chłód | 1...6°C | 3.4 mm (100%) | 35 km/h | mokre, błoto miejscami | 🔴 30 | średnia |
+| sob 02.01 | Lekka mżawka 🔋chłód 💨 | 1...7°C | 1.4 mm (86%) | 56 km/h | mokre, błoto miejscami | 🔴 38 | średnia |
+| niedz 03.01 | Pochmurno 🔋chłód | 0...3°C | 0.0 mm (2%) | 40 km/h | mokre, błoto miejscami | 🟠 50 | wysoka |
+| pon 04.01 | Umiarkowany śnieg ❄️ 🧊 🔋chłód 💨 | -0...2°C | 1.6 mm (62%) | 48 km/h | śnieg | 🔴 0 | niska |
+| wt 05.01 | Przelotny śnieg ❄️ 🔋chłód | 0...1°C | 10.5 mm (78%) | 42 km/h | śnieg | 🔴 0 | średnia |
+| śr 06.01 | Przelotny śnieg ❄️ 🧊 🔋chłód | -2...0°C | 2.2 mm (46%) | 38 km/h | śnieg | 🔴 0 | niska |
+| czw 07.01 | Przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -2...3°C | 2.7 mm (46%) | 52 km/h | śnieg | 🔴 0 | niska |
 
 ### Szczyrk
 _np. Skrzyczne, Szczyrk Mountain Resort; temperatura przeliczona dla ok. 800 m n.p.m._
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| czw 31.12 | Umiarkowany deszcz 🔋chłód 💨 | 1...5°C | 9.0 mm (100%) | 67 km/h | mokre, błoto miejscami | 🔴 0 | niska |
-| pt 01.01 | Słaby śnieg 🧊 🔋chłód 💨 | -2...2°C | 0.7 mm (89%) | 89 km/h | mokre, błoto miejscami | 🔴 3 | niska |
-| sob 02.01 | Słaby śnieg 🧊 🔋chłód 💨 | -2...2°C | 2.4 mm (74%) | 95 km/h | mokre, błoto miejscami | 🔴 0 | wysoka |
-| niedz 03.01 | Umiarkowany śnieg ❄️ 🧊 🔋chłód | -3...-2°C | 3.7 mm (60%) | 27 km/h | śnieg | 🔴 0 | niska |
-| pon 04.01 | Umiarkowany śnieg ❄️ 🧊 🔋chłód 💨 | -4...-3°C | 32.0 mm (89%) | 46 km/h | śnieg | 🔴 0 | średnia |
-| wt 05.01 | Silny śnieg ❄️ 🧊 🔋chłód 💨 | -5...-3°C | 23.2 mm (90%) | 49 km/h | śnieg | 🔴 0 | średnia |
-| śr 06.01 | Słaby śnieg ❄️ 🧊 🔋chłód | -9...-3°C | 4.3 mm (54%) | 28 km/h | śnieg | 🔴 0 | niska |
+| pt 01.01 | Mżawka 🧊 🔋chłód 💨 | -2...2°C | 1.6 mm (100%) | 97 km/h | błotniste | 🔴 0 | średnia |
+| sob 02.01 | Umiarkowany śnieg 🧊 🔋chłód 💨 | -2...2°C | 2.6 mm (94%) | 98 km/h | mokre, błoto miejscami | 🔴 0 | średnia |
+| niedz 03.01 | Pochmurno 🧊 🔋chłód | -4...-2°C | 0.7 mm (30%) | 26 km/h | zamarznięte/śliskie | 🔴 33 | średnia |
+| pon 04.01 | Przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -4...-3°C | 27.3 mm (97%) | 52 km/h | śnieg | 🔴 0 | średnia |
+| wt 05.01 | Przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -4...-3°C | 28.9 mm (96%) | 56 km/h | śnieg | 🔴 0 | średnia |
+| śr 06.01 | Przelotny śnieg ❄️ 🧊 🔋chłód | -6...-2°C | 4.4 mm (71%) | 42 km/h | śnieg | 🔴 0 | niska |
+| czw 07.01 | Przelotny śnieg ❄️ 🧊 🔋chłód 💨 | -3...0°C | 2.6 mm (54%) | 66 km/h | śnieg | 🔴 0 | niska |
 
 ### Limone sul Garda
 _np. Tremalzo, Ponale; prognoza dla okolic jeziora, na szlakach powyżej 1000 m bywa o kilka stopni chłodniej_
 
 | Dzień | Pogoda | Temp. | Opad | Porywy | Szlaki | Ocena | Pewność |
 |---|---|---|---|---|---|---|---|
-| czw 31.12 | Słaby deszcz | 6...9°C | 15.5 mm (100%) | 33 km/h | mokre, błoto miejscami | 🔴 17 | średnia |
-| pt 01.01 | Umiarkowany deszcz | 4...8°C | 3.2 mm (80%) | 28 km/h | błotniste | 🟠 42 | niska |
-| sob 02.01 | Słaby deszcz | 5...10°C | 3.6 mm (75%) | 42 km/h | błotniste | 🔴 34 | niska |
-| niedz 03.01 | Lekka mżawka | 4...7°C | 0.9 mm (52%) | 42 km/h | błotniste | 🟠 52 | niska |
-| pon 04.01 | Pochmurno 🔋chłód | 1...6°C | 0.0 mm (2%) | 40 km/h | mokre, błoto miejscami | 🟡 65 | średnia |
-| wt 05.01 | Przeważnie słonecznie 🔋chłód | 0...6°C | 0.0 mm (1%) | 44 km/h | lekko wilgotne | 🟡 72 | średnia |
-| śr 06.01 | Częściowe zachmurzenie | 0...7°C | 0.0 mm (2%) | 31 km/h | suche | 🟡 72 | średnia |
+| pt 01.01 | Umiarkowany deszcz | 4...9°C | 4.6 mm (95%) | 25 km/h | błotniste | 🟠 42 | niska |
+| sob 02.01 | Lekka mżawka | 5...8°C | 0.6 mm (73%) | 33 km/h | błotniste | 🟡 64 | niska |
+| niedz 03.01 | Lekka mżawka | 3...8°C | 0.0 mm (36%) | 36 km/h | mokre, błoto miejscami | 🟡 65 | niska |
+| pon 04.01 | Pochmurno 🔋chłód | 1...7°C | 0.0 mm (0%) | 42 km/h | lekko wilgotne | 🟡 72 | średnia |
+| wt 05.01 | Mgła 🔋chłód | 0...7°C | 0.0 mm (1%) | 41 km/h | suche | 🟡 72 | średnia |
+| śr 06.01 | Pochmurno | 2...8°C | 0.0 mm (0%) | 19 km/h | suche | 🟢 80 | średnia |
+| czw 07.01 | Pochmurno | 3...8°C | 0.0 mm (3%) | 21 km/h | suche | 🟢 92 | wysoka |
 
 ## Nowości ze świata e-MTB
 
-- Niemiecka manufaktura DEDICATED wprowadza model FASTER 2027 – e-MTB o skoku 190 mm, który zachowuje zwinność roweru enduro i daje opcję całkowitego demontażu silnika.
-- SCOTT rezygnuje z ukrytego dampera w nowym Voltage LE 2027, przekształcając lekką maszynę w pełnowymiarowego e-MTB z silnikiem Avinox M2S i baterią 800 Wh.
-- Amerykańska marka Revel zaprezentowała model ReRun V2 2027, porzucając kategorię light e-MTB na rzecz jednostki Avinox, dwukrotnie większego akumulatora i nowej geometrii enduro (cena od 8 999 euro).
-- Bosch rozwija ekosystem Smart System, w którym zintegrowane czujniki silnika, system ABS oraz elektroniczna zmiana biegów eShift współpracują ze sobą, automatyzując pracę napędu na trudnych technicznie szlakach.
+- Wyczerpujący roczny przegląd E-MTB Reader Survey 2026 analizuje oczekiwania użytkowników wobec technologii, realnego działania na szlaku oraz wsparcia serwisowego.
+- Marka SCOTT zaprezentowała nowy model Voltage LE 2027 z silnikiem Avinox M2S, baterią 800 Wh oraz łatwo dostępnym amortyzatorem, stawiając na łatwiejszy serwis zamiast całkowitego ukrywania konstrukcji.
+- Amerykańska marka Revel zaprezentowała model ReRun V2 2027 oparty na systemie Avinox, rezygnując z lekkiego e-MTB na rzecz enduro z większą baterią i nowym zawieszeniem, startujący od 8 999 euro.
+- Magazyn zaprezentował test porównawczy nowoczesnych rowerów XC (m.in. Specialized, Canyon, Santa Cruz, SCOTT), wskazując, że nowoczesne modele cross-country czerpią wiele rozwiązań technicznych z segmentu enduro.
 
 ## Jak liczymy prognozę
 
